@@ -13,9 +13,9 @@ Site de fotos da família, com senha, feito para o GitHub Pages.
    | Pasta | Álbum |
    |---|---|
    | `construindo-o-saber` | Construindo o Saber |
-   | `os-netos` | Felipe |
-   | `os-filhos` | Em Família |
-   | `inicio-da-familia` | O Início |
+   | `felipe` | Felipe |
+   | `em-familia` | Em Família |
+   | `o-inicio` | O Início |
    | `viagem-a-mato-grosso` | Viagem a Mato Grosso |
 
 2. Copie e cole as fotos na pasta do álbum (.jpg, .jpeg, .png, .webp ou .gif). Pode manter o nome que o celular deu.
