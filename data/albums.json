@@ -19,7 +19,7 @@
         {
           "file": "819408908.384736.JPG",
           "description": "Sidneia, sócia de Márcia e cofundadora da escola, trabalhando no escritório.",
-          "people": "Sidneia",
+          "people": "Sidneia e Márcia",
           "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
         },
         {
@@ -240,10 +240,6 @@
         {
           "file": "819417195.488690.jpg",
           "place": "Cianorte"
-        },
-        {
-          "file": "IMG_1479.jpg",
-          "place": "Cianorte"
         }
       ]
     },
@@ -253,22 +249,43 @@
       "description": "O começo da vida do Felipe.",
       "photos": [
         {
-          "file": "819410314.321948.JPG"
+          "file": "819410314.321948.JPG",
+          "description": "Eu, recém-nascido, no colo da vó Irene. Começava ali uma longa carreira de neto mimado.",
+          "people": "Felipe e Irene",
+          "date": "1996",
+          "place": "Cianorte"
         },
         {
-          "file": "819410346.075324.JPG"
+          "file": "819410346.075324.JPG",
+          "description": "A vó Irene me dando um dos meus primeiros banhos. Spa de luxo, com atendimento personalizado.",
+          "people": "Felipe e Irene",
+          "date": "1996",
+          "place": "Cianorte"
         },
         {
-          "file": "819410393.665077.JPG"
+          "file": "819410393.665077.JPG",
+          "description": "Minha mãe cuidando de mim, recém-nascido. Começava ali o emprego mais difícil da vida dela.",
+          "people": "Felipe e Márcia",
+          "date": "1996",
+          "place": "Cianorte"
         },
         {
-          "file": "819410427.432354.JPG"
+          "file": "819410427.432354.JPG",
+          "description": "Eu, recém-nascido, no meu primeiro carro: o carrinho de bebê.",
+          "people": "Felipe",
+          "date": "1996"
         },
         {
-          "file": "819410463.441791.JPG"
+          "file": "819410463.441791.JPG",
+          "description": "A tia Ana cuidando de mim, recém-nascido.",
+          "people": "Felipe e Ana",
+          "date": "1996"
         },
         {
-          "file": "819410500.164427.JPG"
+          "file": "819410500.164427.JPG",
+          "description": "Minha mãe me alimentando em casa. Prioridades desde cedo.",
+          "people": "Felipe e Márcia",
+          "place": "Minha casa"
         },
         {
           "file": "819410527.772094.JPG"
@@ -277,7 +294,11 @@
           "file": "819410549.340959.JPG"
         },
         {
-          "file": "819410579.387165.JPG"
+          "file": "819410579.387165.JPG",
+          "description": "Eu, recém-nascido, com meu pai, Luís Carlos, na Pracinha do Japonês.",
+          "people": "Felipe e Luís Carlos",
+          "date": "1996",
+          "place": "Pracinha do Japonês, Cianorte"
         },
         {
           "file": "819410615.141747.JPG"
@@ -295,25 +316,40 @@
           "file": "819410731.661854.JPG"
         },
         {
-          "file": "819410788.403112.JPG"
+          "file": "819410788.403112.JPG",
+          "description": "Meu batizado na igreja católica, com meus padrinhos, tio Beto e tia Ana.",
+          "people": "Felipe, José Roberto e Ana",
+          "place": "Igreja católica"
         },
         {
-          "file": "819410802.539161.JPG"
+          "file": "819410802.539161.JPG",
+          "description": "À esquerda, meus padrinhos, tio Beto e tia Ana; ao lado deles, meus pais, Luís Carlos e Márcia.",
+          "people": "José Roberto, Ana, Luís Carlos e Márcia"
         },
         {
           "file": "819410829.767413.JPG"
         },
         {
-          "file": "819410855.242768.JPG"
+          "file": "819410855.242768.JPG",
+          "description": "Eu e meu pai, Luís Carlos.",
+          "people": "Felipe e Luís Carlos"
         },
         {
-          "file": "819410876.459183.JPG"
+          "file": "819410876.459183.JPG",
+          "description": "Meu batizado.",
+          "people": "Felipe"
         },
         {
-          "file": "819410898.436810.JPG"
+          "file": "819410898.436810.JPG",
+          "description": "Eu nas praias de Santa Catarina.",
+          "people": "Felipe",
+          "place": "Litoral de Santa Catarina"
         },
         {
-          "file": "819410923.150915.JPG"
+          "file": "819410923.150915.JPG",
+          "description": "Eu e minha mãe nas praias de Santa Catarina.",
+          "people": "Felipe e Márcia",
+          "place": "Litoral de Santa Catarina"
         },
         {
           "file": "819410947.799433.JPG"
@@ -322,82 +358,144 @@
           "file": "819410960.337163.JPG"
         },
         {
-          "file": "819410999.049197.JPG"
+          "file": "819410999.049197.JPG",
+          "description": "Eu, tio Marcelo e tia Ana descansando na praia. A família adorava descer para o litoral de Santa Catarina: Florianópolis, Itapema, Balneário Camboriú…",
+          "people": "Felipe, Marcelo e Ana",
+          "place": "Litoral de Santa Catarina"
         },
         {
-          "file": "819411037.033312.JPG"
+          "file": "819411037.033312.JPG",
+          "description": "Eu no centro, tio Beto à esquerda, tio Marcelo ao fundo e o vô José Maria à direita, curtindo uma praia.",
+          "people": "Felipe, José Roberto, Marcelo e José Maria"
         },
         {
-          "file": "819411071.953528.JPG"
+          "file": "819411071.953528.JPG",
+          "description": "Eu e minha mãe a caminho da praia.",
+          "people": "Felipe e Márcia"
         },
         {
-          "file": "819411106.381306.JPG"
+          "file": "819411106.381306.JPG",
+          "description": "Eu escondido no guarda-roupa. Minha mãe quase morreu do coração nesse dia. Placar do esconde-esconde: Felipe 1, mãe 0.",
+          "people": "Felipe"
         },
         {
-          "file": "819411141.391428.JPG"
+          "file": "819411141.391428.JPG",
+          "description": "Eu com meu pai, Luís Carlos, minha mãe, Márcia Helena, e a vó Irene.",
+          "people": "Felipe, Luís Carlos, Márcia e Irene"
         },
         {
-          "file": "819411161.854535.JPG"
+          "file": "819411161.854535.JPG",
+          "description": "Eu e minha mãe na casa da Rua Mearim, onde a gente morava.",
+          "people": "Felipe e Márcia",
+          "place": "Rua Mearim"
         },
         {
-          "file": "819411208.189643.JPG"
+          "file": "819411208.189643.JPG",
+          "description": "Eu, minha mãe e a Neusa, funcionária da escola da minha mãe, na minha festa de aniversário em casa.",
+          "people": "Felipe, Márcia e Neusa",
+          "place": "Minha casa"
         },
         {
-          "file": "819411271.944924.JPG"
+          "file": "819411271.944924.JPG",
+          "description": "Eu e minha babá, a famosa “Tia Fatima”. Do outro lado da mesa estava o marido dela, o Tio Jobe. Os dois eram nossos vizinhos.",
+          "people": "Felipe, Fatima e Jobe"
         },
         {
-          "file": "819411295.082391.JPG"
+          "file": "819411295.082391.JPG",
+          "description": "Parentes curtindo a minha festa de aniversário em casa. No centro (bota preta, camisa azul-clara), meu vô José Maria. À direita dele, tomando refrigerante, meu primo Cassiano. À esquerda, o pai do Cassiano, o Tio Mané. À esquerda do Tio Mané (o de bigode), o Tio Alcebides. Na frente, sentado na cadeira, o então jovem primo Luciano.\n\nTirando o meu vô, todo mundo veio de Nova Esperança, uma cidade pequena também no Paraná.",
+          "people": "José Maria, Cassiano, Mané, Alcebides e Luciano",
+          "place": "Minha casa"
         },
         {
-          "file": "819411319.945908.JPG"
+          "file": "819411319.945908.JPG",
+          "description": "Eu e minha mãe curtindo o melhor refrigerante do mundo: o Guaraná Gold Schrin.",
+          "people": "Felipe e Márcia"
         },
         {
-          "file": "819411350.227726.JPG"
+          "file": "819411350.227726.JPG",
+          "description": "Eu e minha babá, a Tia Fatima.",
+          "people": "Felipe e Fatima"
         },
         {
           "file": "819411385.946428.JPG"
         },
         {
-          "file": "819411411.029422.JPG"
+          "file": "819411411.029422.JPG",
+          "description": "Sentados: à esquerda, minha mãe e eu; à direita, minha bisavó, Dona Gloria, e minha prima Juliana.",
+          "people": "Márcia, Felipe, Gloria e Juliana",
+          "place": "Casa da bisa Gloria, Nova Esperança"
         },
         {
-          "file": "819411455.073679.JPG"
+          "file": "819411455.073679.JPG",
+          "description": "Eu e meu pai em casa.",
+          "people": "Felipe e Luís Carlos",
+          "place": "Minha casa, Cianorte"
         },
         {
-          "file": "819411473.418059.JPG"
+          "file": "819411473.418059.JPG",
+          "description": "Eu e minha bisavó, Dona Gloria (mãe da minha vó).",
+          "people": "Felipe e Gloria"
         },
         {
-          "file": "819411504.163533.JPG"
+          "file": "819411504.163533.JPG",
+          "description": "Eu brincando com as minhas pelúcias favoritas.",
+          "people": "Felipe"
         },
         {
-          "file": "819411536.290092.JPG"
+          "file": "819411536.290092.JPG",
+          "description": "Eu, minha prima Juliana e a vó Irene.",
+          "people": "Felipe, Juliana e Irene"
         },
         {
-          "file": "819411569.648286.JPG"
+          "file": "819411569.648286.JPG",
+          "description": "Eu e minha mãe. A moto era do meu pai, e o Fiat 147 amarelo lá no fundo era da minha mãe. Família motorizada.",
+          "people": "Felipe e Márcia"
         },
         {
-          "file": "819411627.851913.JPG"
+          "file": "819411627.851913.JPG",
+          "description": "Meus tios Marcelo e Roberto (mais conhecido como Beto).",
+          "people": "Marcelo e José Roberto"
         },
         {
-          "file": "819411658.965947.JPG"
+          "file": "819411658.965947.JPG",
+          "description": "Eu, aluno do Colégio SESI, num piquenique com os amigos num parque municipal perto da Igreja Matriz.",
+          "people": "Felipe",
+          "place": "Parque perto da Igreja Matriz, Cianorte"
         },
         {
-          "file": "819411695.955415.JPG"
+          "file": "819411695.955415.JPG",
+          "description": "Corintiano desde o berço. As fotos não mentem: nasci pronto para o Mundial. Salve o Corinthians!",
+          "people": "Felipe"
         },
         {
-          "file": "819411750.837591.JPG"
+          "file": "819411750.837591.JPG",
+          "description": "Eu e meus amigos do Colégio SESI num parque municipal.",
+          "people": "Felipe",
+          "place": "Parque municipal, Cianorte"
         },
         {
-          "file": "819411775.779681.JPG"
+          "file": "819411775.779681.JPG",
+          "description": "Eu e minha mãe no Colégio SESI. Na época ela era professora lá e eu, aluno. Matar aula? Nem pensar.",
+          "people": "Felipe e Márcia",
+          "place": "SESI, Cianorte"
         },
         {
-          "file": "819411797.992145.JPG"
+          "file": "819411797.992145.JPG",
+          "description": "Eu em casa, fazendo palhaçada (como sempre).",
+          "people": "Felipe",
+          "place": "Minha casa"
         },
         {
-          "file": "819411830.821762.JPG"
+          "file": "819411830.821762.JPG",
+          "description": "Eu (no centro) com meus melhores amigos, Gustavo Henrique (à esquerda) e Paulo Victor (à direita). O Gustavo é filho da Shirley, professora da escola da minha mãe, e o Paulo é filho da Sidneia, que fundou a escola junto com a minha mãe.",
+          "people": "Felipe, Gustavo Henrique, Paulo Victor, Shirley e Sidneia",
+          "place": "Minha casa"
         },
         {
-          "file": "819411854.392617.JPG"
+          "file": "819411854.392617.JPG",
+          "description": "Eu e minha prima Juliana na casa de praia, em Santa Catarina.",
+          "people": "Felipe e Juliana",
+          "place": "Litoral de Santa Catarina"
         },
         {
           "file": "819411877.793855.JPG"
@@ -406,22 +504,31 @@
           "file": "819411905.139908.JPG"
         },
         {
-          "file": "819411932.560057.JPG"
+          "file": "819411932.560057.JPG",
+          "description": "Eu e minha prima Juliana curtindo uma praia.",
+          "people": "Felipe e Juliana"
         },
         {
-          "file": "819411964.516730.JPG"
+          "file": "819411964.516730.JPG",
+          "description": "Meu aniversário de três anos. Como dá para ver, a festa foi regada aos meus favoritos: bolo de cenoura e Guaraná Gold Schrin.",
+          "people": "Felipe",
+          "date": "1999"
         },
         {
           "file": "819412010.293355.JPG"
         },
         {
-          "file": "819412100.597863.JPG"
+          "file": "819412100.597863.JPG",
+          "description": "Eu e minha primeira namorada, Gabriela, no aniversário do meu primo, com a minha mãe e o meu padrasto, Cleverson.",
+          "people": "Felipe, Gabriela, Márcia e Cleverson"
         },
         {
           "file": "819412139.311575.JPG"
         },
         {
-          "file": "819412761.655649.jpg"
+          "file": "819412761.655649.jpg",
+          "description": "Família reunida! Da esquerda para a direita: tio Beto, tia Ana, vô José, vó Irene, minha prima Juliana, tio Marcelo e Rebecca (ex-namorada do tio).",
+          "people": "José Roberto, Ana, José Maria, Irene, Juliana, Marcelo e Rebecca"
         },
         {
           "file": "819412959.520181.jpg"
@@ -430,76 +537,115 @@
           "file": "819413054.286269.jpg"
         },
         {
-          "file": "819413235.287436.jpg"
+          "file": "819413235.287436.jpg",
+          "description": "Eu e a Juliana na Aquarius, a fábrica de confecção do tio Beto.",
+          "people": "Felipe e Juliana",
+          "place": "Confecção Aquarius"
         },
         {
-          "file": "819413269.309116.jpg"
+          "file": "819413269.309116.jpg",
+          "description": "Eu, a Juliana e minha mãe na Aquarius, a fábrica de confecção do tio Beto.",
+          "people": "Felipe, Juliana e Márcia",
+          "place": "Confecção Aquarius"
         },
         {
           "file": "819413347.972221.jpg"
         },
         {
-          "file": "819413461.400794.jpg"
+          "file": "819413461.400794.jpg",
+          "description": "Eu e meu pai, Luís Carlos, a caminho da praia.",
+          "people": "Felipe e Luís Carlos"
         },
         {
           "file": "819413703.696604.jpg"
         },
         {
-          "file": "819413886.630628.jpg"
+          "file": "819413886.630628.jpg",
+          "description": "Eu com a família em Foz do Iguaçu.",
+          "people": "Felipe",
+          "place": "Foz do Iguaçu"
         },
         {
-          "file": "819414204.300886.jpg"
+          "file": "819414204.300886.jpg",
+          "description": "Festa junina. Arraiá garantido!"
         },
         {
-          "file": "819414246.225131.jpg"
+          "file": "819414246.225131.jpg",
+          "description": "Eu e minha mãe na festa junina.",
+          "people": "Felipe e Márcia"
         },
         {
-          "file": "819414292.295922.jpg"
+          "file": "819414292.295922.jpg",
+          "description": "Meu aniversário de quatro anos. Fica claro que eu era fã de bolo de chocolate e Guaraná Gold Schrin.",
+          "people": "Felipe",
+          "date": "2000"
         },
         {
-          "file": "819414329.899642.jpg"
+          "file": "819414329.899642.jpg",
+          "description": "Eu e minha professora, Claudia.",
+          "people": "Felipe e Claudia"
         },
         {
-          "file": "819414358.890598.jpg"
+          "file": "819414358.890598.jpg",
+          "description": "Eu comemorando o Dia do Índio.",
+          "people": "Felipe"
         },
         {
           "file": "819414386.446812.jpg"
         },
         {
-          "file": "819414420.346369.jpg"
+          "file": "819414420.346369.jpg",
+          "description": "Eu, a vó Irene, meu pai Luís, minha prima Juliana, tio Beto e tia Ana.",
+          "people": "Felipe, Irene, Luís Carlos, Juliana, José Roberto e Ana"
         },
         {
-          "file": "819414461.521230.jpg"
+          "file": "819414461.521230.jpg",
+          "description": "Eu e minha tia postiça, a Sidneia.",
+          "people": "Felipe e Sidneia"
         },
         {
-          "file": "819414492.654174.jpg"
+          "file": "819414492.654174.jpg",
+          "description": "Eu e meu grande amigo Gustavo.",
+          "people": "Felipe e Gustavo"
         },
         {
-          "file": "819414510.275387.jpg"
+          "file": "819414510.275387.jpg",
+          "description": "Eu e minha mãe.",
+          "people": "Felipe e Márcia"
         },
         {
-          "file": "819414548.859887.jpg"
+          "file": "819414548.859887.jpg",
+          "description": "Eu, meus tios Beto e Ana e minha prima Juliana.",
+          "people": "Felipe, José Roberto, Ana e Juliana"
         },
         {
-          "file": "819414587.677374.jpg"
+          "file": "819414587.677374.jpg",
+          "description": ":D"
         },
         {
-          "file": "819414622.815261.jpg"
+          "file": "819414622.815261.jpg",
+          "description": ":D"
         },
         {
-          "file": "819414635.121776.jpg"
+          "file": "819414635.121776.jpg",
+          "description": ":D"
         },
         {
-          "file": "819414675.456316.jpg"
+          "file": "819414675.456316.jpg",
+          "description": ":)"
         },
         {
-          "file": "819414716.409519.jpg"
+          "file": "819414716.409519.jpg",
+          "description": "Festa junina com meu amigo Gustavo.",
+          "people": "Felipe e Gustavo"
         },
         {
           "file": "819414754.791545.jpg"
         },
         {
-          "file": "819414767.330424.jpg"
+          "file": "819414767.330424.jpg",
+          "description": "Eu e o vô José comemorando o Dia dos Avós.",
+          "people": "Felipe e José Maria"
         },
         {
           "file": "819414811.294600.jpg"
@@ -511,16 +657,24 @@
           "file": "819414873.178781.jpg"
         },
         {
-          "file": "819414903.645054.jpg"
+          "file": "819414903.645054.jpg",
+          "description": "Outra festa junina. Se não me engano, o nome dessa garota era Julia. Eu detestei essa festa.",
+          "people": "Felipe e Julia"
         },
         {
-          "file": "819414933.946814.jpg"
+          "file": "819414933.946814.jpg",
+          "description": "Eu de padre em outra festa junina. Com essa cara de anjo, o papel só podia ser meu.",
+          "people": "Felipe"
         },
         {
-          "file": "819414974.353325.jpg"
+          "file": "819414974.353325.jpg",
+          "description": "Eu e meu amigo Paulo Victor fantasiados de personagens do Sítio do Picapau Amarelo, do grande Monteiro Lobato.",
+          "people": "Felipe e Paulo Victor"
         },
         {
-          "file": "819415021.375914.jpg"
+          "file": "819415021.375914.jpg",
+          "description": "Eu e meu amigo Mateus Tunes na feira de ciências do colégio. O orçamento era baixo, mas a vontade era enorme.",
+          "people": "Felipe e Mateus Tunes"
         },
         {
           "file": "819415059.867274.jpg"
@@ -532,22 +686,33 @@
           "file": "819415129.855511.jpg"
         },
         {
-          "file": "819415171.820884.jpg"
+          "file": "819415171.820884.jpg",
+          "description": "Eu e a Juliana no casamento dos nossos primos.",
+          "people": "Felipe e Juliana"
         },
         {
           "file": "819415182.288359.jpg"
         },
         {
-          "file": "819415241.797921.jpg"
+          "file": "819415241.797921.jpg",
+          "description": "Eu e meu pai no Dia dos Pais. Quem montou o caleidoscópio foi a minha mãe (shhh!).",
+          "people": "Felipe e Luís Carlos"
         },
         {
-          "file": "819415294.731273.jpg"
+          "file": "819415294.731273.jpg",
+          "description": "Eu e a minha turma da quarta série. Pelo jeito, por ser filho da dona da escola, eu me achava no direito de não ir de uniforme.",
+          "people": "Felipe",
+          "place": "Escola Construindo o Saber, Cianorte"
         },
         {
-          "file": "819415320.992124.jpg"
+          "file": "819415320.992124.jpg",
+          "description": "Eu com minha prima Juliana e meu melhor amigo, Paulo Victor.",
+          "people": "Felipe, Juliana e Paulo Victor"
         },
         {
-          "file": "819415348.372143.jpg"
+          "file": "819415348.372143.jpg",
+          "description": "Arigatô, sayonara.",
+          "people": "Felipe"
         },
         {
           "file": "819415394.213245.jpg"
@@ -556,43 +721,65 @@
           "file": "819415409.378755.jpg"
         },
         {
-          "file": "819415455.195902.jpg"
+          "file": "819415455.195902.jpg",
+          "description": "Eu e meus melhores amigos, Gustavo Henrique (no centro) e Paulo Victor (à esquerda).",
+          "people": "Felipe, Gustavo Henrique e Paulo Victor"
         },
         {
-          "file": "819415485.597935.jpg"
+          "file": "819415485.597935.jpg",
+          "description": "Eu e meus colegas de classe vestidos de sete anões para um evento da escola. Onde estava o sétimo anão? Até hoje ninguém sabe.",
+          "people": "Felipe"
         },
         {
-          "file": "819415511.086789.jpg"
+          "file": "819415511.086789.jpg",
+          "description": "Eu e minha mãe.",
+          "people": "Felipe e Márcia"
         },
         {
-          "file": "819415535.180206.jpg"
+          "file": "819415535.180206.jpg",
+          "description": "Eu e meus amigos da quarta série na apresentação do Dia das Mães. Eu era apaixonado pela menina de saia jeans e blusa vermelha.",
+          "people": "Felipe"
         },
         {
-          "file": "819415566.895961.jpg"
+          "file": "819415566.895961.jpg",
+          "description": "Minha primeira comunhão. Eu era muito religioso.",
+          "people": "Felipe"
         },
         {
           "file": "819415597.527864.jpg"
         },
         {
-          "file": "819415639.339725.jpg"
+          "file": "819415639.339725.jpg",
+          "description": "A casa onde eu morei boa parte da minha infância.",
+          "place": "Minha casa"
         },
         {
-          "file": "819415676.199659.jpg"
+          "file": "819415676.199659.jpg",
+          "description": "Primeira comunhão. Estou na terceira fileira, fazendo graça para a amiga do lado. Shame on me!",
+          "people": "Felipe"
         },
         {
-          "file": "819415717.603036.jpg"
+          "file": "819415717.603036.jpg",
+          "description": "Eu e meus amigos Gustavo, Paulo Victor e Rafael.",
+          "people": "Felipe, Gustavo, Paulo Victor e Rafael"
         },
         {
-          "file": "819415760.940312.jpg"
+          "file": "819415760.940312.jpg",
+          "description": "Formatura da faculdade. Foi uma formatura adiantada: eu já tinha conseguido vaga no mestrado e precisava me formar antes da hora. As olheiras não mentem: na noite anterior eu tinha virado a madrugada escrevendo um artigo científico. A camiseta de Breaking Bad com “Science, Bitch!” mostra o quanto eu já era apaixonado por ciência.",
+          "people": "Felipe"
         },
         {
-          "file": "819415807.400516.jpg"
+          "file": "819415807.400516.jpg",
+          "description": "Formatura adiantada da faculdade. Fui lá só para pegar o diploma.",
+          "people": "Felipe"
         },
         {
           "file": "819415843.582718.jpg"
         },
         {
-          "file": "819415869.064820.jpg"
+          "file": "819415869.064820.jpg",
+          "description": "Da esquerda para a direita: meu pai Luís, eu, minha mãe Márcia, tio Beto, tio Marcelo, tia Ana e vó Irene.",
+          "people": "Luís Carlos, Felipe, Márcia, José Roberto, Marcelo, Ana e Irene"
         },
         {
           "file": "819415877.675428.jpg"
@@ -604,7 +791,9 @@
           "file": "819415912.498143.jpg"
         },
         {
-          "file": "819415925.944779.jpg"
+          "file": "819415925.944779.jpg",
+          "description": "Eu, minha prima Juliana e minha mãe.",
+          "people": "Felipe, Juliana e Márcia"
         },
         {
           "file": "819415972.758499.jpg"
@@ -625,19 +814,31 @@
           "file": "819417106.994659.jpg"
         },
         {
-          "file": "819417172.793162.jpg"
+          "file": "819417172.793162.jpg",
+          "description": "Noite literária. Eu (no canto direito) com a minha turma da oitava série. Tinha tanta menina bonita nessa turma que nem lembro por quem eu era apaixonado.",
+          "people": "Felipe"
         },
         {
-          "file": "819417210.327329.jpg"
+          "file": "819417210.327329.jpg",
+          "description": "Eu com a minha turma da quarta série.",
+          "people": "Felipe"
         },
         {
-          "file": "819417653.519963.jpg"
+          "file": "819417653.519963.jpg",
+          "description": ":D"
         },
         {
-          "file": "819417733.743583.jpg"
+          "file": "819417733.743583.jpg",
+          "description": ":("
         },
         {
-          "file": "819417746.239466.jpg"
+          "file": "819417746.239466.jpg",
+          "description": ":("
+        },
+        {
+          "file": "IMG_1479.jpg",
+          "description": "Vai, Corinthians!",
+          "people": "Felipe"
         }
       ]
     },
