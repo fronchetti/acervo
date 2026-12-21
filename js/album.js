@@ -34,7 +34,7 @@
     const btn = document.createElement("button");
     btn.className = "photo-thumb";
     btn.setAttribute("aria-label", p.description || `Foto ${i + 1}`);
-    btn.innerHTML = `<img loading="lazy" src="${src(p)}" alt="">${hasCaption(p) ? '<span class="has-caption" aria-hidden="true">✎</span>' : ""}`;
+    btn.innerHTML = `<img loading="lazy" src="${src(p)}" alt="">`;
     btn.addEventListener("click", () => open(i));
     grid.appendChild(btn);
   });
