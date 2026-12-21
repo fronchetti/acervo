@@ -29,6 +29,17 @@ Site de fotos da família, com senha, feito para o GitHub Pages.
 
 ## Legendas (opcional)
 
+### Jeito fácil: página de edição
+
+1. Abra `https://fronchetti.github.io/acervo/editar.html` (precisa da senha).
+2. Escolha o álbum e escreva as legendas olhando cada foto. O que você digita fica guardado no navegador como rascunho.
+3. Clique em **Baixar albums.json**.
+4. Coloque o arquivo baixado na pasta `data` do site, substituindo o `albums.json` que já está lá, e envie para o GitHub.
+
+A página sempre começa pelo `albums.json` publicado no site, com todas as fotos e as legendas já feitas. Depois de baixar, o rascunho é apagado.
+
+### Jeito manual
+
 Depois que as fotos aparecerem no site, abra `data/albums.json` no GitHub (ícone de lápis para editar). Cada foto está assim:
 
 ```json
@@ -66,6 +77,7 @@ index.html            ← tela da senha
 albums.html           ← lista de álbuns
 album.html            ← fotos de um álbum + visualizador
 arvore.html           ← árvore genealógica
+editar.html           ← página para escrever as legendas
 css/style.css
 js/                   ← scripts do site
 data/albums.json      ← álbuns, fotos e legendas

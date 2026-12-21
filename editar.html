@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <title>Editar legendas · Acervo da Família Fronchetti</title>
+  <script src="js/auth.js"></script>
+  <script>requireAuth();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="albums.html">Acervo</a>
+      <a href="arvore.html">Árvore</a>
+    </nav>
+  </header>
+
+  <main class="container editor">
+    <section class="intro">
+      <h1>Editar legendas</h1>
+      <p>Escreva as legendas olhando as fotos. No fim, clique em “Baixar albums.json”.</p>
+    </section>
+
+    <div class="ed-bar">
+      <label class="ed-select">
+        <span>Álbum</span>
+        <select id="ed-album"></select>
+      </label>
+      <span id="ed-progress" class="ed-progress"></span>
+      <span id="ed-status" class="ed-status" aria-live="polite"></span>
+      <div class="ed-actions">
+        <button type="button" id="ed-copy" class="btn-secondary">Copiar</button>
+        <button type="button" id="ed-download" class="btn-primary">Baixar albums.json</button>
+      </div>
+    </div>
+
+    <section id="ed-album-fields" class="ed-album-fields"></section>
+    <div id="ed-list" class="ed-list"><p class="loading">Carregando…</p></div>
+
+    <details class="ed-help">
+      <summary>Como colocar as legendas no site</summary>
+      <ol>
+        <li>Clique em <b>Baixar albums.json</b>.</li>
+        <li>Coloque o arquivo baixado na pasta <code>data</code> do site, substituindo o <code>albums.json</code> que já está lá.</li>
+        <li>Envie para o GitHub como você envia as fotos. Em 1 ou 2 minutos as legendas aparecem no site.</li>
+      </ol>
+      <p>O que você digita fica guardado neste navegador como rascunho, mesmo se fechar a página. <button type="button" id="ed-discard" class="link-btn">Descartar rascunho</button></p>
+    </details>
+  </main>
+
+  <footer class="site-footer">Família Fronchetti</footer>
+  <script src="js/editar.js"></script>
+</body>
+</html>
