@@ -13,7 +13,7 @@ Site de fotos da família, com senha, feito para o GitHub Pages.
    | Pasta | Álbum |
    |---|---|
    | `construindo-o-saber` | Construindo o Saber |
-   | `os-netos` | Os Netos |
+   | `os-netos` | Felipe |
    | `os-filhos` | Os Filhos |
    | `inicio-da-familia` | O Início da Família |
    | `viagem-a-mato-grosso` | Viagem a Mato Grosso |
