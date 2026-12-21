@@ -6,14 +6,16 @@
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="data:,">
   <title>Editar legendas · Acervo da Família Fronchetti</title>
-  <script src="js/auth.js"></script>
+  <script src="js/auth.js?v=3"></script>
   <script>requireAuth();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <!-- Garante que a foto nunca passe do tamanho da tela, mesmo com CSS antigo em cache -->
+  <style>.ed-stage img{max-width:100%;max-height:100%;object-fit:contain}</style>
 </head>
-<body>
+<body class="editor-page">
   <header class="site-header">
     <nav class="site-nav">
       <a href="albums.html">Acervo</a>
@@ -21,40 +23,80 @@
     </nav>
   </header>
 
-  <main class="container editor">
-    <section class="intro">
-      <h1>Editar legendas</h1>
-      <p>Escreva as legendas olhando as fotos. No fim, clique em “Baixar albums.json”.</p>
-    </section>
-
-    <div class="ed-bar">
-      <label class="ed-select">
-        <span>Álbum</span>
-        <select id="ed-album"></select>
-      </label>
-      <span id="ed-progress" class="ed-progress"></span>
-      <span id="ed-status" class="ed-status" aria-live="polite"></span>
-      <div class="ed-actions">
-        <button type="button" id="ed-copy" class="btn-secondary">Copiar</button>
-        <button type="button" id="ed-download" class="btn-primary">Baixar albums.json</button>
-      </div>
+  <main class="ed">
+    <div class="ed-stage" id="ed-stage">
+      <button type="button" class="ed-arrow prev" id="ed-prev" aria-label="Foto anterior">‹</button>
+      <img id="ed-img" alt="">
+      <button type="button" class="ed-arrow next" id="ed-next-arrow" aria-label="Próxima foto">›</button>
+      <p id="ed-empty" class="ed-empty" hidden>Este álbum ainda não tem fotos.</p>
     </div>
 
-    <section id="ed-album-fields" class="ed-album-fields"></section>
-    <div id="ed-list" class="ed-list"><p class="loading">Carregando…</p></div>
+    <aside class="ed-panel">
+      <div class="ed-top">
+        <label class="ed-field">
+          <span>Álbum</span>
+          <select id="ed-album"></select>
+        </label>
+        <div class="ed-counter">
+          <span id="ed-pos">–</span>
+          <span id="ed-file" class="ed-file"></span>
+        </div>
+        <div class="ed-progressbar" aria-hidden="true"><span id="ed-bar"></span></div>
+        <p id="ed-progress" class="ed-progress"></p>
+      </div>
 
-    <details class="ed-help">
-      <summary>Como colocar as legendas no site</summary>
-      <ol>
-        <li>Clique em <b>Baixar albums.json</b>.</li>
-        <li>Coloque o arquivo baixado na pasta <code>data</code> do site, substituindo o <code>albums.json</code> que já está lá.</li>
-        <li>Envie para o GitHub como você envia as fotos. Em 1 ou 2 minutos as legendas aparecem no site.</li>
-      </ol>
-      <p>O que você digita fica guardado neste navegador como rascunho, mesmo se fechar a página. <button type="button" id="ed-discard" class="link-btn">Descartar rascunho</button></p>
-    </details>
+      <div id="ed-form" class="ed-form">
+        <label class="ed-field">
+          <span>Descrição</span>
+          <textarea id="f-description" rows="3" placeholder="O que está acontecendo na foto"></textarea>
+        </label>
+        <label class="ed-field">
+          <span>Quem aparece</span>
+          <input id="f-people" type="text" placeholder="Ex.: Márcia, Felipe e Juliana">
+        </label>
+        <div class="ed-row">
+          <label class="ed-field">
+            <span>Quando</span>
+            <input id="f-date" type="text" placeholder="Ex.: Natal de 1998">
+          </label>
+          <label class="ed-field">
+            <span>Onde</span>
+            <input id="f-place" type="text" placeholder="Ex.: Cianorte">
+          </label>
+        </div>
+        <label class="ed-check"><input id="f-cover" type="checkbox"> Usar como capa do álbum</label>
+        <p class="ed-tip">Enter vai para a próxima foto · Shift+Enter quebra a linha</p>
+      </div>
+
+      <div class="ed-nav">
+        <button type="button" id="ed-prev-btn" class="btn-secondary">← Anterior</button>
+        <button type="button" id="ed-next" class="btn-primary">Próxima →</button>
+      </div>
+      <button type="button" id="ed-skip" class="link-btn ed-skip">Pular para a próxima sem legenda</button>
+
+      <details class="ed-album-details">
+        <summary>Título e descrição do álbum</summary>
+        <label class="ed-field"><span>Título</span><input id="al-title" type="text"></label>
+        <label class="ed-field"><span>Descrição</span><input id="al-description" type="text"></label>
+      </details>
+
+      <div class="ed-save">
+        <p id="ed-status" class="ed-status" aria-live="polite"></p>
+        <button type="button" id="ed-download" class="btn-primary wide">Baixar albums.json</button>
+        <button type="button" id="ed-copy" class="link-btn">ou copiar o conteúdo</button>
+        <details class="ed-help">
+          <summary>Como colocar as legendas no site</summary>
+          <ol>
+            <li>Clique em <b>Baixar albums.json</b>.</li>
+            <li>Coloque o arquivo na pasta <code>data</code> do site, no lugar do <code>albums.json</code> que já está lá.</li>
+            <li>Envie para o GitHub. Em 1 ou 2 minutos as legendas aparecem.</li>
+          </ol>
+          <p>O que você digita fica guardado neste navegador até você baixar. <button type="button" id="ed-discard" class="link-btn">Descartar rascunho</button></p>
+        </details>
+      </div>
+    </aside>
   </main>
 
-  <footer class="site-footer">Família Fronchetti</footer>
-  <script src="js/editar.js"></script>
+  <script src="js/editar.js?v=3"></script>
 </body>
 </html>

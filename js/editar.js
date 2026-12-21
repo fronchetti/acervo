@@ -1,22 +1,19 @@
-// Editor de legendas: mostra as fotos de um álbum com campos ao lado
-// e gera um albums.json novo para substituir o do site.
+// Editor de legendas, uma foto por vez.
 // Sempre parte do data/albums.json publicado (com todas as fotos e legendas já feitas).
 // O rascunho do navegador só guarda o que foi digitado e ainda não foi baixado.
+// Abre direto num álbum/foto com editar.html?a=<slug>&f=<número da foto>
 {
   const DRAFT_KEY = "acervo-fronchetti-rascunho";
-  const FIELDS = [
-    { key: "description", label: "Descrição", wide: true },
-    { key: "people", label: "Quem aparece" },
-    { key: "date", label: "Quando" },
-    { key: "place", label: "Onde" },
-  ];
+  const FIELDS = ["description", "people", "date", "place"];
   const $ = (id) => document.getElementById(id);
-  const sel = $("ed-album"), list = $("ed-list"), albumBox = $("ed-album-fields");
-  let data = null, current = null, dirty = false, saveTimer = null;
+  const sel = $("ed-album"), img = $("ed-img");
+  let data = null, slug = null, idx = 0, dirty = false, saveTimer = null;
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const src = (slug, file) => `photos/${encodeURIComponent(slug)}/${encodeURIComponent(file)}`;
-  const hasCaption = (p) => FIELDS.some((f) => (p[f.key] || "").trim());
+  const src = (s, file) => `photos/${encodeURIComponent(s)}/${encodeURIComponent(file)}`;
+  const hasCaption = (p) => FIELDS.some((k) => (p[k] || "").trim());
+  const album = () => data.albums.find((a) => a.slug === slug);
+  const photos = () => album().photos || [];
 
   // ---------- Rascunho ----------
   function readDraft() {
@@ -27,103 +24,127 @@
     saveTimer = setTimeout(() => {
       try {
         localStorage.setItem(DRAFT_KEY, JSON.stringify({ savedAt: Date.now(), albums: data.albums }));
-        status("Rascunho salvo neste navegador");
-      } catch (e) { status("Não foi possível salvar o rascunho"); }
+        status("Rascunho salvo neste navegador. Baixe o albums.json quando terminar.");
+      } catch (e) { status("Não foi possível salvar o rascunho."); }
     }, 400);
   }
-  // Põe as legendas do rascunho nas fotos que ainda existem
   function mergeDraft(draft) {
     if (!draft || !Array.isArray(draft.albums)) return 0;
     let n = 0;
     for (const da of draft.albums) {
       const a = data.albums.find((x) => x.slug === da.slug);
       if (!a) continue;
-      for (const k of ["title", "description", "era", "cover"]) if (da[k] !== undefined && da[k] !== a[k]) { a[k] = da[k]; n++; }
+      for (const k of ["title", "description", "cover"]) if (da[k] !== undefined && da[k] !== a[k]) { a[k] = da[k]; n++; }
       for (const dp of da.photos || []) {
         const p = (a.photos || []).find((x) => x.file === dp.file);
         if (!p) continue;
-        for (const f of FIELDS) if ((dp[f.key] || "") !== (p[f.key] || "")) { p[f.key] = dp[f.key]; n++; }
+        for (const k of FIELDS) if ((dp[k] || "") !== (p[k] || "")) { p[k] = dp[k]; n++; }
       }
     }
     return n;
   }
+  const status = (t) => { $("ed-status").textContent = t; };
+  function changed() { dirty = true; saveDraft(); progress(); }
 
-  function status(t) {
-    $("ed-status").textContent = t;
-  }
-  function markDirty() {
-    dirty = true;
-    saveDraft();
-    progress();
-  }
-
-  // ---------- Desenho ----------
+  // ---------- Mostrar ----------
   function progress() {
-    const a = album();
-    if (!a) return;
-    const photos = a.photos || [];
-    const done = photos.filter(hasCaption).length;
-    $("ed-progress").textContent = photos.length ? `${done} de ${photos.length} fotos com legenda` : "Álbum sem fotos";
+    const ph = photos();
+    const done = ph.filter(hasCaption).length;
+    $("ed-progress").textContent = ph.length ? `${done} de ${ph.length} fotos com legenda` : "";
+    $("ed-bar").style.width = ph.length ? `${(done / ph.length) * 100}%` : "0";
     for (const o of sel.options) {
-      const al = data.albums.find((x) => x.slug === o.value);
-      const ph = al.photos || [];
-      o.textContent = `${al.title} (${ph.filter(hasCaption).length}/${ph.length})`;
+      const a = data.albums.find((x) => x.slug === o.value);
+      const p = a.photos || [];
+      o.textContent = `${a.title} (${p.filter(hasCaption).length}/${p.length})`;
     }
   }
-  const album = () => data.albums.find((a) => a.slug === current);
 
-  function renderAlbum() {
-    const a = album();
-    albumBox.innerHTML = `
-      <label class="ed-field"><span>Título do álbum</span><input id="al-title" type="text" value="${esc(a.title)}"></label>
-      <label class="ed-field"><span>Descrição do álbum</span><input id="al-description" type="text" value="${esc(a.description)}"></label>`;
-    for (const k of ["title", "description"]) {
-      $(`al-${k}`).addEventListener("input", (e) => { a[k] = e.target.value; markDirty(); });
-    }
-
-    const photos = a.photos || [];
-    if (!photos.length) {
-      list.innerHTML = '<p class="empty-album">Este álbum ainda não tem fotos. Coloque fotos na pasta dele e envie para o GitHub.</p>';
+  function show() {
+    const a = album(), ph = photos();
+    $("al-title").value = a.title || "";
+    $("al-description").value = a.description || "";
+    const empty = !ph.length;
+    $("ed-empty").hidden = !empty;
+    img.hidden = empty;
+    $("ed-form").classList.toggle("disabled", empty);
+    for (const id of ["ed-prev", "ed-next-arrow", "ed-prev-btn", "ed-next", "ed-skip"]) $(id).disabled = empty;
+    for (const k of FIELDS) $(`f-${k}`).disabled = empty;
+    $("f-cover").disabled = empty;
+    if (empty) {
+      $("ed-pos").textContent = "Sem fotos";
+      $("ed-file").textContent = "";
+      for (const k of FIELDS) $(`f-${k}`).value = "";
       progress();
       return;
     }
-    const cover = a.cover || photos[0].file;
-    list.innerHTML = photos.map((p, i) => `
-      <article class="ed-item${hasCaption(p) ? " done" : ""}" data-i="${i}">
-        <a class="ed-photo" href="${src(a.slug, p.file)}" target="_blank" rel="noopener" title="Abrir a foto em tamanho grande">
-          <img loading="lazy" src="${src(a.slug, p.file)}" alt="">
-        </a>
-        <div class="ed-fields">
-          <div class="ed-meta">
-            <span class="ed-num">${i + 1} / ${photos.length}</span>
-            <span class="ed-file">${esc(p.file)}</span>
-            <label class="ed-cover"><input type="radio" name="cover" value="${i}"${p.file === cover ? " checked" : ""}> Capa do álbum</label>
-          </div>
-          ${FIELDS.map((f) => f.wide
-            ? `<label class="ed-field wide"><span>${f.label}</span><textarea rows="2" data-k="${f.key}">${esc(p[f.key])}</textarea></label>`
-            : `<label class="ed-field"><span>${f.label}</span><input type="text" data-k="${f.key}" value="${esc(p[f.key])}"></label>`).join("")}
-        </div>
-      </article>`).join("");
+    idx = Math.max(0, Math.min(idx, ph.length - 1));
+    const p = ph[idx];
+    img.src = src(a.slug, p.file);
+    img.alt = p.description || `Foto ${idx + 1}`;
+    $("ed-pos").textContent = `Foto ${idx + 1} de ${ph.length}`;
+    $("ed-file").textContent = p.file;
+    for (const k of FIELDS) $(`f-${k}`).value = p[k] || "";
+    $("f-cover").checked = (a.cover || ph[0].file) === p.file;
+    $("ed-prev-btn").disabled = idx === 0;
+    $("ed-prev").disabled = idx === 0;
+    $("ed-next").textContent = idx === ph.length - 1 ? "Última foto" : "Próxima →";
+    $("ed-next").disabled = idx === ph.length - 1;
+    $("ed-next-arrow").disabled = idx === ph.length - 1;
+    // Pré-carrega a próxima
+    if (ph[idx + 1]) { const pre = new Image(); pre.src = src(a.slug, ph[idx + 1].file); }
     progress();
+    try { history.replaceState(null, "", `?a=${encodeURIComponent(a.slug)}&f=${idx + 1}`); } catch (e) {}
   }
 
-  list.addEventListener("input", (e) => {
-    const k = e.target.dataset.k;
-    if (!k) return;
-    const item = e.target.closest(".ed-item");
-    const p = album().photos[+item.dataset.i];
-    p[k] = e.target.value;
-    item.classList.toggle("done", hasCaption(p));
-    markDirty();
-  });
-  list.addEventListener("change", (e) => {
-    if (e.target.name !== "cover") return;
-    album().cover = album().photos[+e.target.value].file;
-    markDirty();
-  });
-  sel.addEventListener("change", () => { current = sel.value; renderAlbum(); window.scrollTo({ top: 0 }); });
+  function go(n, focus = true) {
+    const ph = photos();
+    if (!ph.length) return;
+    idx = Math.max(0, Math.min(n, ph.length - 1));
+    show();
+    if (focus) $("f-description").focus();
+  }
+  const next = () => go(idx + 1);
+  const prev = () => go(idx - 1);
+  function skip() {
+    const ph = photos();
+    for (let i = 1; i <= ph.length; i++) {
+      const j = (idx + i) % ph.length;
+      if (!hasCaption(ph[j])) return go(j);
+    }
+    status("Todas as fotos deste álbum já têm legenda.");
+  }
 
-  // ---------- Exportar ----------
+  // ---------- Eventos ----------
+  for (const k of FIELDS) {
+    const el = $(`f-${k}`);
+    el.addEventListener("input", () => { photos()[idx][k] = el.value; changed(); });
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); next(); }
+    });
+  }
+  $("f-cover").addEventListener("change", (e) => {
+    const a = album();
+    if (e.target.checked) a.cover = photos()[idx].file;
+    else delete a.cover;
+    changed();
+  });
+  for (const k of ["title", "description"]) {
+    $(`al-${k}`).addEventListener("input", (e) => { album()[k] = e.target.value; changed(); });
+  }
+  $("ed-next").addEventListener("click", next);
+  $("ed-next-arrow").addEventListener("click", next);
+  $("ed-prev-btn").addEventListener("click", prev);
+  $("ed-prev").addEventListener("click", prev);
+  $("ed-skip").addEventListener("click", skip);
+  sel.addEventListener("change", () => { slug = sel.value; idx = 0; show(); });
+  document.addEventListener("keydown", (e) => {
+    const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+    if (typing) return;
+    if (e.key === "ArrowRight") next();
+    if (e.key === "ArrowLeft") prev();
+  });
+
+  // ---------- Salvar ----------
   function cleanJson() {
     const out = {
       albums: data.albums.map((a) => {
@@ -133,7 +154,7 @@
         if (a.cover) o.cover = a.cover;
         o.photos = (a.photos || []).map((p) => {
           const q = { file: p.file };
-          for (const f of FIELDS) if ((p[f.key] || "").trim()) q[f.key] = p[f.key].trim();
+          for (const k of FIELDS) if ((p[k] || "").trim()) q[k] = p[k].trim();
           return q;
         });
         return o;
@@ -141,16 +162,13 @@
     };
     return JSON.stringify(out, null, 2) + "\n";
   }
-
-  // Depois de baixar ou copiar, as legendas estão no arquivo novo:
-  // o rascunho é apagado para nunca passar por cima do albums.json do site.
+  // Depois de baixar ou copiar, o rascunho é apagado para nunca passar por cima do albums.json do site.
   function finished(msg) {
     clearTimeout(saveTimer);
     try { localStorage.removeItem(DRAFT_KEY); } catch (e) {}
     dirty = false;
     status(msg);
   }
-
   $("ed-download").addEventListener("click", () => {
     const blob = new Blob([cleanJson()], { type: "application/json" });
     const a = document.createElement("a");
@@ -160,7 +178,7 @@
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-    finished("albums.json baixado. Agora substitua o da pasta data e envie para o GitHub.");
+    finished("albums.json baixado (pasta Downloads). Coloque na pasta data do site e envie para o GitHub.");
   });
   $("ed-copy").addEventListener("click", async () => {
     try {
@@ -184,15 +202,16 @@
       if (!res.ok) throw new Error(res.status);
       data = await res.json();
     } catch (e) {
-      list.innerHTML = '<p class="loading">Não foi possível carregar os álbuns.</p>';
+      status("Não foi possível carregar os álbuns.");
       return;
     }
-    const restored = mergeDraft(readDraft());
-    if (restored) status("Rascunho anterior recuperado");
+    if (mergeDraft(readDraft())) { dirty = true; status("Rascunho anterior recuperado. Baixe o albums.json quando terminar."); }
     sel.innerHTML = data.albums.map((a) => `<option value="${esc(a.slug)}">${esc(a.title)}</option>`).join("");
-    const firstWithPhotos = data.albums.find((a) => (a.photos || []).length) || data.albums[0];
-    current = firstWithPhotos.slug;
-    sel.value = current;
-    renderAlbum();
+    const q = new URLSearchParams(location.search);
+    const wanted = data.albums.find((a) => a.slug === q.get("a"));
+    slug = (wanted || data.albums.find((a) => (a.photos || []).length) || data.albums[0]).slug;
+    sel.value = slug;
+    idx = Math.max(0, (parseInt(q.get("f"), 10) || 1) - 1);
+    show();
   })();
 }
