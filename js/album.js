@@ -52,7 +52,6 @@
     img.src = src(p);
     img.alt = p.description || `Foto ${current + 1} de ${album.title}`;
     counter.textContent = `${current + 1} / ${photos.length}`;
-    $("viewer-edit").href = `editar.html?a=${encodeURIComponent(album.slug)}&f=${current + 1}`;
 
     if (hasCaption(p)) {
       const meta = [
