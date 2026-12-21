@@ -11,7 +11,8 @@
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const src = (s, file) => `photos/${encodeURIComponent(s)}/${encodeURIComponent(file)}`;
-  const hasCaption = (p) => FIELDS.some((k) => (p[k] || "").trim());
+  // Conta como "com legenda" quando tem descrição ou pessoas (o local sozinho não conta)
+  const hasCaption = (p) => ["description", "people"].some((k) => (p[k] || "").trim());
   const album = () => data.albums.find((a) => a.slug === slug);
   const photos = () => album().photos || [];
 

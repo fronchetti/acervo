@@ -4,25 +4,794 @@
       "slug": "construindo-o-saber",
       "title": "Construindo o Saber",
       "description": "A escola que Márcia criou em Cianorte como pedagoga.",
-      "photos": []
+      "cover": "819408949.963808.JPG",
+      "photos": [
+        {
+          "file": "819408835.813091.JPG",
+          "description": "Cozinha da escola, no primeiro prédio.",
+          "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
+        },
+        {
+          "file": "819408877.068313.JPG",
+          "description": "Escritório da escola, no primeiro prédio.",
+          "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
+        },
+        {
+          "file": "819408908.384736.JPG",
+          "description": "Sidneia, sócia de Márcia e cofundadora da escola, trabalhando no escritório.",
+          "people": "Sidneia",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819408922.472177.JPG",
+          "description": "Claudia, professora da escola, com os alunos da sua turma.",
+          "people": "Claudia",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819408935.883029.JPG",
+          "description": "Brinquedoteca da escola, no primeiro prédio.",
+          "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
+        },
+        {
+          "file": "819408949.963808.JPG",
+          "description": "O primeiro prédio da escola, numa casa alugada.",
+          "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
+        },
+        {
+          "file": "819408964.634265.JPG",
+          "description": "Parquinho da escola.",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819409010.670592.JPG",
+          "description": "Casinha de bonecas da escola.",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819409068.570380.JPG",
+          "description": "Páscoa na escola, com as professoras Shirley e Claudia e a Sidneia vestida de coelhinho da Páscoa.",
+          "people": "Shirley, Claudia e Sidneia",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819409091.980517.JPG",
+          "description": "Páscoa com as crianças.",
+          "people": "Sidneia",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819409153.532225.JPG",
+          "description": "Sala de aula da escola, no primeiro prédio.",
+          "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
+        },
+        {
+          "file": "819409169.379825.JPG",
+          "description": "Sala de aula da escola, no primeiro prédio.",
+          "place": "Escola Construindo o Saber (Rua Florianópolis), Cianorte"
+        },
+        {
+          "file": "819409199.395901.JPG",
+          "description": "Festa junina.",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409211.194263.JPG",
+          "description": "Festa do Dia das Mães.",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409243.956517.JPG",
+          "description": "Festa junina.",
+          "place": "SESI, Cianorte"
+        },
+        {
+          "file": "819409257.864237.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409284.118917.JPG",
+          "description": "Márcia e Sidneia, fundadoras da escola.",
+          "people": "Márcia e Sidneia",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409347.912569.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409361.262484.JPG",
+          "description": "Festa do folclore brasileiro, com as crianças vestidas de boi-bumbá.",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409381.568334.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409411.328101.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409424.345792.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409452.886998.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409467.389094.JPG",
+          "description": "Festa da escola com o tema “Paz no mundo”.",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409497.262134.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409509.602305.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409543.596614.JPG",
+          "description": "Desfile cívico.",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409574.999194.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409603.473137.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409617.453247.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409656.879119.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409684.437470.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409729.908720.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409757.188194.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409790.997154.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409817.835408.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409876.270070.JPG",
+          "people": "Márcia",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409902.245761.JPG",
+          "description": "Festa de Natal.",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409948.827390.JPG",
+          "description": "Márcia e Sidneia, cofundadoras da escola, com as professoras.",
+          "people": "Márcia e Sidneia",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409965.622358.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819409985.102885.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819410007.567696.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819410038.476398.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819410072.284915.JPG",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819413100.433089.jpg",
+          "description": "Márcia e Sidneia, cofundadoras da escola, no prédio novo.",
+          "people": "Márcia e Sidneia",
+          "place": "Escola Construindo o Saber, Cianorte"
+        },
+        {
+          "file": "819413130.224688.jpg",
+          "description": "Márcia e Sidneia, cofundadoras do Colégio Construindo o Saber.",
+          "people": "Márcia e Sidneia",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819413799.545276.jpg",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819413825.995785.jpg",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819416247.047924.jpg",
+          "description": "Em 2010, a escola foi vendida ao Instituto Morena Rosa, da confecção Morena Rosa. Márcia continuou trabalhando lá como diretora do projeto social.",
+          "people": "Márcia",
+          "date": "2010",
+          "place": "Cianorte"
+        },
+        {
+          "file": "819417195.488690.jpg",
+          "place": "Cianorte"
+        },
+        {
+          "file": "IMG_1479.jpg",
+          "place": "Cianorte"
+        }
+      ]
     },
     {
       "slug": "os-netos",
       "title": "Os Netos",
       "description": "O começo da vida dos netos.",
-      "photos": []
+      "photos": [
+        {
+          "file": "819410314.321948.JPG"
+        },
+        {
+          "file": "819410346.075324.JPG"
+        },
+        {
+          "file": "819410393.665077.JPG"
+        },
+        {
+          "file": "819410427.432354.JPG"
+        },
+        {
+          "file": "819410463.441791.JPG"
+        },
+        {
+          "file": "819410500.164427.JPG"
+        },
+        {
+          "file": "819410527.772094.JPG"
+        },
+        {
+          "file": "819410549.340959.JPG"
+        },
+        {
+          "file": "819410579.387165.JPG"
+        },
+        {
+          "file": "819410615.141747.JPG"
+        },
+        {
+          "file": "819410644.621957.JPG"
+        },
+        {
+          "file": "819410673.800180.JPG"
+        },
+        {
+          "file": "819410707.381466.JPG"
+        },
+        {
+          "file": "819410731.661854.JPG"
+        },
+        {
+          "file": "819410788.403112.JPG"
+        },
+        {
+          "file": "819410802.539161.JPG"
+        },
+        {
+          "file": "819410829.767413.JPG"
+        },
+        {
+          "file": "819410855.242768.JPG"
+        },
+        {
+          "file": "819410876.459183.JPG"
+        },
+        {
+          "file": "819410898.436810.JPG"
+        },
+        {
+          "file": "819410923.150915.JPG"
+        },
+        {
+          "file": "819410947.799433.JPG"
+        },
+        {
+          "file": "819410960.337163.JPG"
+        },
+        {
+          "file": "819410999.049197.JPG"
+        },
+        {
+          "file": "819411037.033312.JPG"
+        },
+        {
+          "file": "819411071.953528.JPG"
+        },
+        {
+          "file": "819411106.381306.JPG"
+        },
+        {
+          "file": "819411141.391428.JPG"
+        },
+        {
+          "file": "819411161.854535.JPG"
+        },
+        {
+          "file": "819411208.189643.JPG"
+        },
+        {
+          "file": "819411271.944924.JPG"
+        },
+        {
+          "file": "819411295.082391.JPG"
+        },
+        {
+          "file": "819411319.945908.JPG"
+        },
+        {
+          "file": "819411350.227726.JPG"
+        },
+        {
+          "file": "819411385.946428.JPG"
+        },
+        {
+          "file": "819411411.029422.JPG"
+        },
+        {
+          "file": "819411455.073679.JPG"
+        },
+        {
+          "file": "819411473.418059.JPG"
+        },
+        {
+          "file": "819411504.163533.JPG"
+        },
+        {
+          "file": "819411536.290092.JPG"
+        },
+        {
+          "file": "819411569.648286.JPG"
+        },
+        {
+          "file": "819411627.851913.JPG"
+        },
+        {
+          "file": "819411658.965947.JPG"
+        },
+        {
+          "file": "819411695.955415.JPG"
+        },
+        {
+          "file": "819411750.837591.JPG"
+        },
+        {
+          "file": "819411775.779681.JPG"
+        },
+        {
+          "file": "819411797.992145.JPG"
+        },
+        {
+          "file": "819411830.821762.JPG"
+        },
+        {
+          "file": "819411854.392617.JPG"
+        },
+        {
+          "file": "819411877.793855.JPG"
+        },
+        {
+          "file": "819411905.139908.JPG"
+        },
+        {
+          "file": "819411932.560057.JPG"
+        },
+        {
+          "file": "819411964.516730.JPG"
+        },
+        {
+          "file": "819412010.293355.JPG"
+        },
+        {
+          "file": "819412100.597863.JPG"
+        },
+        {
+          "file": "819412139.311575.JPG"
+        },
+        {
+          "file": "819412761.655649.jpg"
+        },
+        {
+          "file": "819412959.520181.jpg"
+        },
+        {
+          "file": "819413054.286269.jpg"
+        },
+        {
+          "file": "819413235.287436.jpg"
+        },
+        {
+          "file": "819413269.309116.jpg"
+        },
+        {
+          "file": "819413347.972221.jpg"
+        },
+        {
+          "file": "819413461.400794.jpg"
+        },
+        {
+          "file": "819413703.696604.jpg"
+        },
+        {
+          "file": "819413886.630628.jpg"
+        },
+        {
+          "file": "819414204.300886.jpg"
+        },
+        {
+          "file": "819414246.225131.jpg"
+        },
+        {
+          "file": "819414292.295922.jpg"
+        },
+        {
+          "file": "819414329.899642.jpg"
+        },
+        {
+          "file": "819414358.890598.jpg"
+        },
+        {
+          "file": "819414386.446812.jpg"
+        },
+        {
+          "file": "819414420.346369.jpg"
+        },
+        {
+          "file": "819414461.521230.jpg"
+        },
+        {
+          "file": "819414492.654174.jpg"
+        },
+        {
+          "file": "819414510.275387.jpg"
+        },
+        {
+          "file": "819414548.859887.jpg"
+        },
+        {
+          "file": "819414587.677374.jpg"
+        },
+        {
+          "file": "819414622.815261.jpg"
+        },
+        {
+          "file": "819414635.121776.jpg"
+        },
+        {
+          "file": "819414675.456316.jpg"
+        },
+        {
+          "file": "819414716.409519.jpg"
+        },
+        {
+          "file": "819414754.791545.jpg"
+        },
+        {
+          "file": "819414767.330424.jpg"
+        },
+        {
+          "file": "819414811.294600.jpg"
+        },
+        {
+          "file": "819414835.923478.jpg"
+        },
+        {
+          "file": "819414873.178781.jpg"
+        },
+        {
+          "file": "819414903.645054.jpg"
+        },
+        {
+          "file": "819414933.946814.jpg"
+        },
+        {
+          "file": "819414974.353325.jpg"
+        },
+        {
+          "file": "819415021.375914.jpg"
+        },
+        {
+          "file": "819415059.867274.jpg"
+        },
+        {
+          "file": "819415094.194877.jpg"
+        },
+        {
+          "file": "819415129.855511.jpg"
+        },
+        {
+          "file": "819415171.820884.jpg"
+        },
+        {
+          "file": "819415182.288359.jpg"
+        },
+        {
+          "file": "819415241.797921.jpg"
+        },
+        {
+          "file": "819415294.731273.jpg"
+        },
+        {
+          "file": "819415320.992124.jpg"
+        },
+        {
+          "file": "819415348.372143.jpg"
+        },
+        {
+          "file": "819415394.213245.jpg"
+        },
+        {
+          "file": "819415409.378755.jpg"
+        },
+        {
+          "file": "819415455.195902.jpg"
+        },
+        {
+          "file": "819415485.597935.jpg"
+        },
+        {
+          "file": "819415511.086789.jpg"
+        },
+        {
+          "file": "819415535.180206.jpg"
+        },
+        {
+          "file": "819415566.895961.jpg"
+        },
+        {
+          "file": "819415597.527864.jpg"
+        },
+        {
+          "file": "819415639.339725.jpg"
+        },
+        {
+          "file": "819415676.199659.jpg"
+        },
+        {
+          "file": "819415717.603036.jpg"
+        },
+        {
+          "file": "819415760.940312.jpg"
+        },
+        {
+          "file": "819415807.400516.jpg"
+        },
+        {
+          "file": "819415843.582718.jpg"
+        },
+        {
+          "file": "819415869.064820.jpg"
+        },
+        {
+          "file": "819415877.675428.jpg"
+        },
+        {
+          "file": "819415899.829939.jpg"
+        },
+        {
+          "file": "819415912.498143.jpg"
+        },
+        {
+          "file": "819415925.944779.jpg"
+        },
+        {
+          "file": "819415972.758499.jpg"
+        },
+        {
+          "file": "819416004.823757.jpg"
+        },
+        {
+          "file": "819416111.280170.jpg"
+        },
+        {
+          "file": "819416137.109103.jpg"
+        },
+        {
+          "file": "819416170.465027.jpg"
+        },
+        {
+          "file": "819417106.994659.jpg"
+        },
+        {
+          "file": "819417172.793162.jpg"
+        },
+        {
+          "file": "819417210.327329.jpg"
+        },
+        {
+          "file": "819417653.519963.jpg"
+        },
+        {
+          "file": "819417733.743583.jpg"
+        },
+        {
+          "file": "819417746.239466.jpg"
+        }
+      ]
     },
     {
       "slug": "os-filhos",
       "title": "Os Filhos",
       "description": "O começo da vida dos filhos.",
-      "photos": []
+      "photos": [
+        {
+          "file": "819412071.856599.JPG"
+        },
+        {
+          "file": "819412691.910742.jpg"
+        },
+        {
+          "file": "819412713.944431.jpg"
+        },
+        {
+          "file": "819412734.059410.jpg"
+        },
+        {
+          "file": "819412819.527559.jpg"
+        },
+        {
+          "file": "819412854.107537.jpg"
+        },
+        {
+          "file": "819413549.447380.jpg"
+        },
+        {
+          "file": "819414071.632864.jpg"
+        },
+        {
+          "file": "819415984.968282.jpg"
+        },
+        {
+          "file": "819416042.566102.jpg"
+        },
+        {
+          "file": "819416056.823508.jpg"
+        },
+        {
+          "file": "819416074.912719.jpg"
+        },
+        {
+          "file": "819416311.895371.jpg"
+        },
+        {
+          "file": "819416366.635262.jpg"
+        },
+        {
+          "file": "819416377.579374.jpg"
+        },
+        {
+          "file": "819416466.571624.jpg"
+        },
+        {
+          "file": "819416528.823963.jpg"
+        },
+        {
+          "file": "819417667.352435.jpg"
+        },
+        {
+          "file": "819494538.544092.jpg"
+        },
+        {
+          "file": "819494692.636034.jpg"
+        }
+      ]
     },
     {
       "slug": "inicio-da-familia",
       "title": "O Início da Família",
       "description": "Os bisavós, os avós e os primeiros tempos da família.",
-      "photos": []
+      "photos": [
+        {
+          "file": "819412599.639860.jpg"
+        },
+        {
+          "file": "819412624.105065.jpg"
+        },
+        {
+          "file": "819412649.869656.jpg"
+        },
+        {
+          "file": "819412667.817823.jpg"
+        },
+        {
+          "file": "819412791.548721.jpg"
+        },
+        {
+          "file": "819413184.864639.jpg"
+        },
+        {
+          "file": "819413586.528505.jpg"
+        },
+        {
+          "file": "819413618.241507.jpg"
+        },
+        {
+          "file": "819414016.858606.jpg"
+        },
+        {
+          "file": "819414122.685971.jpg"
+        },
+        {
+          "file": "819415944.977488.jpg"
+        },
+        {
+          "file": "819415957.153789.jpg"
+        },
+        {
+          "file": "819494299.340970.jpg"
+        },
+        {
+          "file": "819494344.976475.jpg"
+        },
+        {
+          "file": "819494403.123016.jpg"
+        },
+        {
+          "file": "819494454.157287.jpg"
+        },
+        {
+          "file": "819494480.128045.jpg"
+        },
+        {
+          "file": "819494613.775811.jpg"
+        },
+        {
+          "file": "819494641.439119.jpg"
+        },
+        {
+          "file": "819494656.731912.jpg"
+        },
+        {
+          "file": "819494674.842030.jpg"
+        },
+        {
+          "file": "819494712.504639.jpg"
+        },
+        {
+          "file": "819495109.375558.jpg"
+        },
+        {
+          "file": "819495202.031966.jpg"
+        },
+        {
+          "file": "819495504.067409.jpg"
+        },
+        {
+          "file": "819495595.224185.jpg"
+        }
+      ]
     },
     {
       "slug": "viagem-a-mato-grosso",
