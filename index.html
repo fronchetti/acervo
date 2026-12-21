@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <title>Acervo da Família Fronchetti</title>
+  <meta name="claude:search" content="A password-protected family photo archive with albums of old and recent photos. Visitors enter a password, browse album cards styled like vintage prints, and open photos in a full-screen viewer with optional captions. Warm brown and cream look, like an old family photo album.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/auth.js"></script>
+  <script>if (isAuthenticated()) window.location.replace("albums.html");</script>
+</head>
+<body class="gate-page">
+  <main class="gate">
+    <div class="gate-card">
+      <p class="eyebrow">Acervo da família</p>
+      <h1>Fronchetti</h1>
+      <p class="tagline">Nossas histórias, nossos rostos, nossas memórias</p>
+      <div class="divider" aria-hidden="true"></div>
+
+      <form id="gate-form" autocomplete="off">
+        <label for="password">Digite a senha da família</label>
+        <input type="password" id="password" name="password" required autofocus placeholder="Senha">
+        <button type="submit">Entrar</button>
+        <p id="gate-error" class="gate-error" role="alert" hidden>Senha incorreta. Tente novamente.</p>
+      </form>
+      <p class="gate-footer"><em>Desde sempre, juntos.</em></p>
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById("gate-form");
+    const input = document.getElementById("password");
+    const error = document.getElementById("gate-error");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!window.crypto || !crypto.subtle) {
+        error.textContent = "Abra o site por https (ou por um servidor local) para entrar.";
+        error.hidden = false;
+        return;
+      }
+      if (await checkPassword(input.value)) {
+        setAuthenticated();
+        window.location.href = "albums.html";
+      } else {
+        error.textContent = "Senha incorreta. Tente novamente.";
+        error.hidden = false;
+        input.value = "";
+        input.focus();
+        form.classList.remove("shake"); void form.offsetWidth; form.classList.add("shake");
+      }
+    });
+  </script>
+</body>
+</html>

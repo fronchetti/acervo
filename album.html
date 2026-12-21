@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <title>Álbum · Acervo da Família Fronchetti</title>
+  <script src="js/auth.js"></script>
+  <script>requireAuth();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="albums.html" aria-current="page">Acervo</a>
+      <a href="arvore.html">Árvore</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <a href="albums.html" class="back-link">← Todos os álbuns</a>
+    <section class="album-header">
+      <p id="album-era" class="eyebrow"></p>
+      <h1 id="album-title">Carregando…</h1>
+      <p id="album-description" class="album-description"></p>
+      <p id="album-count" class="album-count"></p>
+    </section>
+    <div id="photo-grid" class="photo-grid"></div>
+  </main>
+
+  <!-- Visualizador em tela cheia -->
+  <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Visualizador de fotos" hidden>
+    <div class="viewer-top">
+      <span id="viewer-counter" class="viewer-counter"></span>
+      <button id="viewer-close" class="viewer-btn close" aria-label="Fechar">×</button>
+    </div>
+    <button id="viewer-prev" class="viewer-btn nav prev" aria-label="Foto anterior">‹</button>
+    <figure class="viewer-figure">
+      <div class="viewer-stage"><img id="viewer-img" alt=""></div>
+      <figcaption id="viewer-caption" class="viewer-caption"></figcaption>
+    </figure>
+    <button id="viewer-next" class="viewer-btn nav next" aria-label="Próxima foto">›</button>
+  </div>
+
+  <footer class="site-footer">Família Fronchetti</footer>
+  <script src="js/album.js"></script>
+</body>
+</html>

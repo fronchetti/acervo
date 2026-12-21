@@ -1,0 +1,42 @@
+{
+  "root": {
+    "name": "José Maria",
+    "spouse": {
+      "name": "Irene"
+    },
+    "children": [
+      {
+        "name": "José Roberto",
+        "spouse": {
+          "name": "Ana Cristina"
+        },
+        "children": [
+          {
+            "name": "Juliana",
+            "spouse": {
+              "name": "Bernardo"
+            }
+          },
+          {
+            "name": "Guilherme"
+          }
+        ]
+      },
+      {
+        "name": "Marcelo"
+      },
+      {
+        "name": "Márcia",
+        "spouse": {
+          "name": "Luís Carlos",
+          "separated": true
+        },
+        "children": [
+          {
+            "name": "Felipe"
+          }
+        ]
+      }
+    ]
+  }
+}

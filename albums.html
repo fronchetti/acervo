@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <title>Álbuns · Acervo da Família Fronchetti</title>
+  <script src="js/auth.js"></script>
+  <script>requireAuth();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="albums.html" aria-current="page">Acervo</a>
+      <a href="arvore.html">Árvore</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Nossos álbuns</h1>
+      <p>Histórias, rostos e lugares da família Fronchetti.</p>
+    </section>
+    <div id="album-grid" class="album-grid" aria-live="polite">
+      <p class="loading">Carregando álbuns…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">Família Fronchetti</footer>
+  <script src="js/albums.js"></script>
+</body>
+</html>

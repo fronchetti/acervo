@@ -1,0 +1,5 @@
+Cole aqui as fotos do álbum "O Início da Família".
+
+Formatos aceitos: .jpg, .jpeg, .png, .webp, .gif
+As fotos aparecem no site na ordem do nome do arquivo.
+Este arquivo de texto pode ficar aqui: o site ignora ele.
