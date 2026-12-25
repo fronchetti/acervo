@@ -219,7 +219,6 @@ a { color: inherit; }
 .gen-row { display: grid; gap: .9rem; }
 .pair { display: flex; align-items: stretch; }
 .pair .amp { flex: 0 0 22px; align-self: center; text-align: center; font-family: var(--serif-display); font-style: italic; color: var(--olive); }
-.pair .amp.sep { font-style: normal; letter-spacing: -.05em; }
 .card {
   flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem;
   font: inherit; color: inherit; text-align: center; cursor: pointer; padding: .6rem .5rem; min-height: 62px;
@@ -227,7 +226,7 @@ a { color: inherit; }
 }
 .card:hover, .card:focus-visible { border-color: var(--terracotta); outline: 0; box-shadow: 0 0 0 2px rgba(61, 90, 108, .25); }
 .card-name { font-family: var(--serif-display); font-size: 1rem; line-height: 1.2; }
-.card-years { font-size: .85rem; color: var(--ink-soft); }
+.card-years { font-size: .85rem; line-height: 1.3; color: var(--ink-soft); }
 .card-parents { font-size: .82rem; color: var(--ink-soft); line-height: 1.3; }
 .tree.focused .card:not(.on), .tree.focused .amp { opacity: .35; }
 .tree.focused .tree-lines path:not(.on) { opacity: .3; }
@@ -253,7 +252,6 @@ a { color: inherit; }
 }
 .tree-panel[hidden] { display: none; }
 .tree-panel h2 { font-size: 1.35rem; color: var(--terracotta-dark); }
-.panel-years { margin: .15rem 0 0; color: var(--ink-soft); }
 .tree-panel dl { margin: .7rem 0 0; display: grid; gap: .3rem; }
 .tree-panel dl div { display: grid; grid-template-columns: 8rem 1fr; gap: .5rem; }
 .tree-panel dt { color: var(--ink-soft); }

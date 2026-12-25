@@ -78,7 +78,7 @@ Daí em diante, todo envio de arquivos publica o site de novo sozinho.
 
 ## Árvore genealógica
 
-A página da árvore (`arvore.html`) lê `data/familia.json`. Cada pessoa tem `name` e, se quiser, `born` (nascimento), `died` (falecimento), `note` (observação curta embaixo do nome), `spouse` (cônjuge, com os mesmos campos e `"separated": true` se o casal se separou, mostrado como `//`) e `children` (lista de filhos, cada um com os mesmos campos).
+A página da árvore (`arvore.html`) lê `data/familia.json`. Cada pessoa tem `name` e, se quiser, `born` (nascimento), `died` (falecimento), `bornDate` e `diedDate` (datas completas, mostradas ao tocar na pessoa), `diedPlace` (onde faleceu), `note` (lugar de nascimento ou origem), `spouse` (o par da pessoa, com os mesmos campos) e `children` (lista de filhos, cada um com os mesmos campos).
 
 Os antepassados aparecem acima da árvore. Para isso, uma pessoa do casal principal tem `parents`, com `father` e `mother`; cada um deles pode ter os próprios `parents`, e assim por diante. `siblings` é um texto com os nomes dos irmãos.
 

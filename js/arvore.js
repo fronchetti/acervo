@@ -23,8 +23,8 @@
     people.push(p);
     return p;
   }
-  function addCouple(list, level, separated) {
-    const c = { level, separated, members: [], children: [] };
+  function addCouple(list, level) {
+    const c = { level, members: [], children: [] };
     c.members = list.filter(Boolean).map((d) => addPerson(d, c));
     c.width = c.members.length * PERSON + (c.members.length - 1) * LINK;
     couples.push(c);
@@ -41,7 +41,7 @@
     });
   }
   function buildDown(p, level) {
-    const c = addCouple([p, p.spouse], level, p.spouse && p.spouse.separated);
+    const c = addCouple([p, p.spouse], level);
     (p.children || []).forEach((k) => link(c, buildDown(k, level - 1).members[0]));
     return c;
   }
@@ -92,18 +92,17 @@
     <section class="gen">
       <h2 class="gen-label">${NAMES[l] || `${l}ª geração acima`}</h2>
       <div class="gen-row">${couples.filter((c) => c.level === l).sort((a, b) => a.x - b.x).map((c) => `
-        <div class="pair" data-c="${couples.indexOf(c)}">${c.members.map(card).join(
-          c.separated ? '<span class="amp sep" title="Separados">//</span>' : '<span class="amp" title="Casados">&amp;</span>')}</div>`).join("")}
+        <div class="pair" data-c="${couples.indexOf(c)}">${c.members.map(card).join('<span class="amp">&amp;</span>')}</div>`).join("")}
       </div>
     </section>`).join("");
   document.getElementById("tree-basis").textContent = `Avós, bisavós e trisavós de ${joinNames(youngest)}.`;
 
   function card(p) {
-    const y = years(p.data);
     const parents = p.from ? `<span class="card-parents">Pais: ${p.from.members.map((m) => esc(m.data.name)).join(" e ")}</span>` : "";
     return `<button type="button" class="card" data-p="${p.id}" aria-pressed="false">
       <span class="card-name">${esc(p.data.name)}</span>
-      ${y ? `<span class="card-years">${esc(y)}</span>` : ""}${parents}
+      ${p.data.born ? `<span class="card-years">Nasc. ${esc(p.data.born)}</span>` : ""}
+      ${p.data.died ? `<span class="card-years">Falec. ${esc(p.data.died)}</span>` : ""}${parents}
     </button>`;
   }
 
@@ -180,15 +179,16 @@
     const kids = p.couple.children.filter((k) => k.couple.level < p.couple.level);
     const sibs = d.siblings || (p.from ? names(p.from.children.filter((k) => k !== p)) : "");
     const rows = [
-      ["Origem", d.note],
+      ["Nascimento", d.born && [inWords(d.bornDate || d.born), d.note].filter(Boolean).join(", ")],
+      ["Falecimento", d.died && [inWords(d.diedDate || d.died), d.diedPlace].filter(Boolean).join(", ")],
+      ["Origem", !d.born && d.note],
       ["Pais", p.from && names(p.from.members)],
       ["Irmãos", sibs],
-      [p.couple.separated ? "Separação" : "Casamento", partner && `${p.couple.separated ? "foi casado(a) com" : "com"} ${partner.data.name}`],
-      ["Outro casamento", d.formerSpouses && joinNames(d.formerSpouses.map((s) => s.name))],
+      ["Com", partner && partner.data.name],
       ["Filhos", kids.length && names(kids)],
     ].filter((r) => r[1]);
     panel.innerHTML = `<button type="button" class="panel-close" aria-label="Fechar">×</button>
-      <h2>${esc(d.name)}</h2>${years(d) ? `<p class="panel-years">${esc(years(d))}</p>` : ""}
+      <h2>${esc(d.name)}</h2>
       <dl>${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`;
     panel.querySelector(".panel-close").addEventListener("click", () => select(selected));
   }
@@ -196,12 +196,8 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape" && selected !== null) select(selected); });
 })();
 
-function years(p) {
-  if (p.born && p.died) return `${p.born} – ${p.died}`;
-  if (p.born) return `n. ${p.born}`;
-  if (p.died) return `† ${p.died}`;
-  return "";
-}
+// "c. 1934" (data aproximada) vira "por volta de 1934"
+const inWords = (t) => String(t).replace(/^c\. /, "por volta de ");
 
 function joinNames(list) {
   return list.length > 1 ? `${list.slice(0, -1).join(", ")} e ${list[list.length - 1]}` : list[0] || "";

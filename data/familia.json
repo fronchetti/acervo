@@ -4,17 +4,23 @@
     "spouse": {
       "name": "Irene",
       "born": "1948",
+      "bornDate": "17 de abril de 1948",
+      "note": "Penápolis, São Paulo",
       "parents": {
         "father": {
           "name": "Manoel Ferreira Pereira Braz",
           "born": "1925",
+          "bornDate": "25 de julho de 1925",
           "died": "1989",
+          "diedDate": "29 de novembro de 1989",
+          "diedPlace": "Maringá, Paraná",
           "note": "Ourém, Portugal",
           "siblings": "António, Maria de Jesus, Maria Júlia e Silvino",
           "parents": {
             "father": {
               "name": "Manuel Pereira Braz",
               "born": "1885",
+              "bornDate": "26 de fevereiro de 1885",
               "died": "c. 1934",
               "note": "Ourém, Portugal",
               "siblings": "Joaquim, Joaquina, Ana, Maria José, António, José, Joaquim e Júlia",
@@ -50,6 +56,8 @@
             "mother": {
               "name": "Joana de Jesus",
               "born": "1884",
+              "bornDate": "25 de fevereiro de 1884",
+              "died": "1966",
               "note": "Ourém, Portugal",
               "parents": {
                 "father": {
@@ -83,6 +91,7 @@
         "mother": {
           "name": "Maria da Glória Arnaut Braz",
           "born": "1926",
+          "bornDate": "12 de dezembro de 1926",
           "note": "Aiuruoca, Minas Gerais",
           "parents": {
             "father": {
@@ -119,8 +128,7 @@
       {
         "name": "Márcia",
         "spouse": {
-          "name": "Luís Carlos",
-          "separated": true
+          "name": "Luís Carlos"
         },
         "children": [
           {
