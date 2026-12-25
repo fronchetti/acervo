@@ -1,6 +1,33 @@
 {
   "root": {
     "name": "José Maria",
+    "note": "Matão, São Paulo",
+    "about": "O sobrenome original da família é Franchetti. A grafia Fronchetti veio de um erro de digitação.",
+    "siblings": "Maria José, Roberto e outros",
+    "parents": {
+      "father": {
+        "name": "Elvio Franchetti",
+        "born": "1923",
+        "bornDate": "16 de dezembro de 1923",
+        "died": "2007",
+        "diedDate": "12 de dezembro de 2007",
+        "diedPlace": "Cianorte, Paraná",
+        "note": "Matão, São Paulo",
+        "about": "Levou a família para o noroeste do Paraná por volta de 1950. Acamparam mais de seis meses à beira do rio até a casa de madeira ficar pronta, e ali ele plantou café. Também transportava a produção da região em um caminhão Fargo. Depois da geada de 1955, mudou-se para Atalaia e passou a levar passageiros até Nova Esperança em duas peruas. Organizou o grupo que abriu a Estrada Nova, entre as duas cidades, e a construção de três pontes nos anos 1960. Desde 2024, o viaduto da BR-376 com a PR-218, em Nova Esperança, leva o nome dele.",
+        "siblings": "Tarcílio e Maurílio",
+        "parents": {
+          "father": {
+            "name": "Santo Franchetti"
+          },
+          "mother": {
+            "name": "Tereza de Jesus Barreira"
+          }
+        }
+      },
+      "mother": {
+        "name": "Antonia Fortunatto Franchetti"
+      }
+    },
     "spouse": {
       "name": "Irene",
       "born": "1948",
