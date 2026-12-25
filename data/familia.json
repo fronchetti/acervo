@@ -2,7 +2,98 @@
   "root": {
     "name": "José Maria",
     "spouse": {
-      "name": "Irene"
+      "name": "Irene",
+      "born": "1948",
+      "parents": {
+        "father": {
+          "name": "Manoel Ferreira Pereira Braz",
+          "born": "1925",
+          "died": "1989",
+          "note": "Ourém, Portugal",
+          "siblings": "António, Maria de Jesus, Maria Júlia e Silvino",
+          "parents": {
+            "father": {
+              "name": "Manuel Pereira Braz",
+              "born": "1885",
+              "died": "c. 1934",
+              "note": "Ourém, Portugal",
+              "siblings": "Joaquim, Joaquina, Ana, Maria José, António, José, Joaquim e Júlia",
+              "parents": {
+                "father": {
+                  "name": "José Pereira Braz Borges",
+                  "died": "c. 1914",
+                  "note": "Santa Catarina da Serra, Leiria",
+                  "parents": {
+                    "father": {
+                      "name": "Manoel Pereira Braz"
+                    },
+                    "mother": {
+                      "name": "Joaquina dos Reis"
+                    }
+                  }
+                },
+                "mother": {
+                  "name": "Mariana Pereira",
+                  "died": "c. 1938",
+                  "note": "Ourém, Portugal",
+                  "parents": {
+                    "father": {
+                      "name": "Manoel Ferreira"
+                    },
+                    "mother": {
+                      "name": "Anna Maria"
+                    }
+                  }
+                }
+              }
+            },
+            "mother": {
+              "name": "Joana de Jesus",
+              "born": "1884",
+              "note": "Ourém, Portugal",
+              "parents": {
+                "father": {
+                  "name": "Manuel Ferreira Cabaço",
+                  "note": "Ourém, Portugal",
+                  "parents": {
+                    "father": {
+                      "name": "José Ferreira Cabaço"
+                    },
+                    "mother": {
+                      "name": "Maria dos Reis"
+                    }
+                  }
+                },
+                "mother": {
+                  "name": "Maria Joaquina",
+                  "note": "Ourém, Portugal",
+                  "parents": {
+                    "father": {
+                      "name": "António Baptista"
+                    },
+                    "mother": {
+                      "name": "Maria de Jesus"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "mother": {
+          "name": "Maria da Glória Arnaut Braz",
+          "born": "1926",
+          "note": "Aiuruoca, Minas Gerais",
+          "parents": {
+            "father": {
+              "name": "Pedro Arnaut Toledo"
+            },
+            "mother": {
+              "name": "Jandyra Flôres"
+            }
+          }
+        }
+      }
     },
     "children": [
       {

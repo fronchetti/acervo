@@ -12,6 +12,11 @@
     }
     albums.forEach((album) => {
       const count = (album.photos || []).length;
+      const docs = (album.documents || []).length;
+      const total = [
+        count && `${count} ${count === 1 ? "foto" : "fotos"}`,
+        docs && `${docs} ${docs === 1 ? "documento" : "documentos"}`,
+      ].filter(Boolean).join(" · ");
       const cover = album.cover || ((album.photos || [])[0] || {}).file;
       const a = document.createElement("a");
       a.className = "album-card";
@@ -24,7 +29,7 @@
           ${album.era ? `<p class="eyebrow">${esc(album.era)}</p>` : ""}
           <h2>${esc(album.title)}</h2>
           ${album.description ? `<p>${esc(album.description)}</p>` : ""}
-          <p class="album-count">${count ? `${count} ${count === 1 ? "foto" : "fotos"}` : "Ainda sem fotos"}</p>
+          <p class="album-count">${total || "Ainda sem fotos"}</p>
         </div>`;
       grid.appendChild(a);
     });

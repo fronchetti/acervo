@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -30,6 +30,11 @@
       <p id="album-count" class="album-count"></p>
       <a id="album-edit" class="btn-secondary edit-link" href="editar.html">✎ Editar legendas</a>
     </section>
+    <section id="doc-section" class="doc-section" hidden>
+      <h2 class="section-title">Documentos</h2>
+      <div id="doc-grid" class="doc-grid"></div>
+    </section>
+    <h2 id="photo-heading" class="section-title" hidden>Fotos</h2>
     <div id="photo-grid" class="photo-grid"></div>
   </main>
 
@@ -37,17 +42,21 @@
   <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Visualizador de fotos" hidden>
     <div class="viewer-top">
       <span id="viewer-counter" class="viewer-counter"></span>
+      <div class="viewer-tools">
+        <button id="viewer-zoom" class="viewer-tool" hidden>Ampliar</button>
+        <a id="viewer-pdf" class="viewer-tool" target="_blank" rel="noopener" hidden>Abrir PDF</a>
+      </div>
       <button id="viewer-close" class="viewer-btn close" aria-label="Fechar">×</button>
     </div>
     <button id="viewer-prev" class="viewer-btn nav prev" aria-label="Foto anterior">‹</button>
     <figure class="viewer-figure">
-      <div class="viewer-stage"><img id="viewer-img" alt=""></div>
+      <div id="viewer-stage" class="viewer-stage"><img id="viewer-img" alt=""></div>
       <figcaption id="viewer-caption" class="viewer-caption"></figcaption>
     </figure>
     <button id="viewer-next" class="viewer-btn nav next" aria-label="Próxima foto">›</button>
   </div>
 
   <footer class="site-footer">Família Fronchetti</footer>
-  <script src="js/album.js?v=5"></script>
+  <script src="js/album.js?v=6"></script>
 </body>
 </html>

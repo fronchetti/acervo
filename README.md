@@ -56,6 +56,16 @@ Dica: confira o arquivo em https://jsonlint.com antes de salvar. Uma vírgula fa
 
 Num álbum, você também pode escolher a capa com `"cover": "IMG_2041.jpg"`. Sem isso, a capa é a primeira foto.
 
+## Documentos
+
+Um álbum também pode ter documentos (certidões, fichas, listas de navio). Eles aparecem antes das fotos, na ordem do `data/albums.json`. Cada documento tem uma pasta em `documentos/<álbum>/<id>/` com as páginas em imagem e o PDF, e uma entrada em `documents` no álbum:
+
+```json
+{ "id": "1947-certidao-de-casamento", "title": "Casamento de Manoel e Maria da Glória", "description": "…", "people": "…", "date": "21 de junho de 1947", "place": "Penápolis, São Paulo", "pages": ["pagina-1.jpg"], "pdf": "1947-certidao-de-casamento.pdf" }
+```
+
+`source` (de onde veio o documento) é opcional. Os originais ficam em `arquivos-manoel/`, que não vai para o GitHub. Antes de publicar um documento, cubra RG, CPF e endereço de pessoas vivas.
+
 ## Como publicar no GitHub Pages (uma vez só)
 
 1. Crie um repositório no GitHub (ex.: `acervo-fronchetti`). No plano grátis ele precisa ser **público**.
@@ -70,6 +80,8 @@ Daí em diante, todo envio de arquivos publica o site de novo sozinho.
 
 A página da árvore (`arvore.html`) lê `data/familia.json`. Cada pessoa tem `name` e, se quiser, `born` (nascimento), `died` (falecimento), `note` (observação curta embaixo do nome), `spouse` (cônjuge, com os mesmos campos e `"separated": true` se o casal se separou, mostrado como `//`) e `children` (lista de filhos, cada um com os mesmos campos).
 
+Os antepassados aparecem acima da árvore. Para isso, uma pessoa do casal principal tem `parents`, com `father` e `mother`; cada um deles pode ter os próprios `parents`, e assim por diante. `siblings` é um texto com os nomes dos irmãos.
+
 ## Estrutura
 
 ```
@@ -83,6 +95,7 @@ js/                   ← scripts do site
 data/albums.json      ← álbuns, fotos e legendas
 data/familia.json     ← árvore genealógica
 photos/<álbum>/       ← as fotos de cada álbum
+documentos/<álbum>/   ← os documentos de cada álbum
 scripts/atualizar_albuns.py      ← coloca as fotos novas no albums.json
 .github/workflows/publicar-site.yml  ← publica o site a cada envio
 robots.txt            ← mantém o site fora do Google

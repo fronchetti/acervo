@@ -1049,6 +1049,153 @@
       "slug": "o-inicio",
       "title": "O Início",
       "description": "Os bisavós, os avós e os primeiros tempos da família.",
+      "documents": [
+        {
+          "id": "1925-certidao-de-nascimento-manoel",
+          "title": "Certidão de nascimento de Manoel",
+          "description": "Manoel nasceu às 13h, no Moinho de Areia, em Ourém. O nome dos quatro avós também está aqui. Esta cópia foi emitida em 1941, para a viagem ao Brasil.",
+          "people": "Manoel Ferreira Pereira Braz",
+          "date": "25 de julho de 1925",
+          "place": "Ourém, Portugal",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1925-certidao-de-nascimento-manoel.pdf"
+        },
+        {
+          "id": "1941-ficha-consular-silvino",
+          "title": "Ficha de imigração de Silvino",
+          "description": "Irmão de Manoel e o primeiro dos três que vieram em 1941. Chegou no navio Bagé, em 26 de junho.",
+          "people": "Silvino Pereira Braz",
+          "date": "2 de junho de 1941",
+          "place": "Lisboa, Portugal",
+          "source": "Arquivo Nacional, Rio de Janeiro · BR RJANRIO OL.0.FCN, RTE.057903075",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1941-ficha-consular-silvino.pdf"
+        },
+        {
+          "id": "1941-ficha-consular-maria-de-jesus",
+          "title": "Ficha de imigração de Maria de Jesus",
+          "description": "Irmã de Manoel. Desembarcou em Santos em 18 de julho, do navio Cabo de Hornos.",
+          "people": "Maria de Jesus Braz",
+          "date": "1º de julho de 1941",
+          "place": "Lisboa, Portugal",
+          "source": "Arquivo Nacional, Rio de Janeiro · BR RJANRIO OL.0.FCN, RTE.057415023",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1941-ficha-consular-maria-de-jesus.pdf"
+        },
+        {
+          "id": "1941-pedido-para-visto-manoel",
+          "title": "Pedido para o visto de Manoel",
+          "description": "Aos 15 anos, agricultor e morando em Lisboa, Manoel precisou de uma certidão da polícia portuguesa para ter o passaporte visado.",
+          "people": "Manoel Ferreira Pereira Braz",
+          "date": "9 de julho de 1941",
+          "place": "Lisboa, Portugal",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1941-pedido-para-visto-manoel.pdf"
+        },
+        {
+          "id": "1941-ficha-consular-maria-julia",
+          "title": "Ficha de imigração de Maria Júlia",
+          "description": "Irmã de Manoel. Chegou no navio Bagé em 29 de setembro e foi morar em Penápolis, para onde a mãe e o irmão iriam no ano seguinte.",
+          "people": "Maria Júlia Braz",
+          "date": "22 de agosto de 1941",
+          "place": "Lisboa, Portugal",
+          "source": "Arquivo Nacional, Rio de Janeiro · BR RJANRIO OL.0.FCN, RTE.057409075",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1941-ficha-consular-maria-julia.pdf"
+        },
+        {
+          "id": "1942-atestado-de-saude-manoel",
+          "title": "Atestado de saúde de Manoel",
+          "description": "Exame exigido de quem vinha morar no Brasil. Manoel tinha 16 anos.",
+          "people": "Manoel Ferreira Pereira Braz",
+          "date": "30 de junho de 1942",
+          "place": "Lisboa, Portugal",
+          "pages": [
+            "pagina-1.jpg"
+          ],
+          "pdf": "1942-atestado-de-saude-manoel.pdf"
+        },
+        {
+          "id": "1942-livro-de-passaportes-lisboa",
+          "title": "Livro de passaportes de Lisboa",
+          "description": "Joana e Manoel aparecem juntos, unidos por uma chave, com os números 268 e 269 e destino Brasil. A segunda imagem é a capa do livro.",
+          "people": "Joana de Jesus e Manoel Ferreira Pereira Braz",
+          "date": "1º de julho de 1942",
+          "place": "Governo Civil de Lisboa, Portugal",
+          "source": "Arquivo Nacional da Torre do Tombo · PT/TT/AC/GCL/H-D/001/0007",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1942-livro-de-passaportes-lisboa.pdf"
+        },
+        {
+          "id": "1942-ficha-consular-joana",
+          "title": "Ficha de imigração de Joana",
+          "description": "A mãe de Manoel, viúva, com o filho de 16 anos anotado na ficha. Joana não sabia escrever: no lugar da assinatura está a sua digital.",
+          "people": "Joana de Jesus",
+          "date": "1º de julho de 1942",
+          "place": "Lisboa, Portugal",
+          "source": "Arquivo Nacional, Rio de Janeiro · BR RJANRIO OL.0.FCN, RTE.051304031",
+          "pages": [
+            "pagina-1.jpg",
+            "pagina-2.jpg"
+          ],
+          "pdf": "1942-ficha-consular-joana.pdf"
+        },
+        {
+          "id": "1942-lista-de-passageiros-cuyaba",
+          "title": "A chegada ao Brasil no navio Cuyabá",
+          "description": "Joana e Manoel são os passageiros 23 e 24. Vieram de Lisboa na terceira classe, com destino a Penápolis.",
+          "people": "Joana de Jesus e Manoel Ferreira Pereira Braz",
+          "date": "2 de agosto de 1942",
+          "place": "Rio de Janeiro",
+          "source": "Arquivo Nacional, Rio de Janeiro · BR RJANRIO OL.0.RPV, PRJ.33511",
+          "pages": [
+            "pagina-1.jpg"
+          ],
+          "pdf": "1942-lista-de-passageiros-cuyaba.pdf"
+        },
+        {
+          "id": "1947-certidao-de-casamento",
+          "title": "Casamento de Manoel e Maria da Glória",
+          "description": "Manoel, português de Ourém, e Maria da Glória, mineira de Aiuruoca, casaram-se em Penápolis.",
+          "people": "Manoel Ferreira Pereira Braz e Maria da Glória Arnaut",
+          "date": "21 de junho de 1947",
+          "place": "Penápolis, São Paulo",
+          "pages": [
+            "pagina-1.jpg"
+          ],
+          "pdf": "1947-certidao-de-casamento.pdf"
+        },
+        {
+          "id": "1989-certidao-de-obito-manoel",
+          "title": "Certidão de óbito de Manoel",
+          "description": "Manoel morreu aos 64 anos e foi sepultado em Nova Esperança, no Paraná, onde morava. Alguns dados pessoais foram cobertos nesta cópia.",
+          "people": "Manoel Ferreira Pereira Braz",
+          "date": "29 de novembro de 1989",
+          "place": "Maringá, Paraná",
+          "pages": [
+            "pagina-1.jpg"
+          ],
+          "pdf": "1989-certidao-de-obito-manoel.pdf"
+        }
+      ],
       "photos": [
         {
           "file": "819412599.639860.jpg"

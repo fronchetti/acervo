@@ -153,6 +153,7 @@
         if ((a.description || "").trim()) o.description = a.description.trim();
         if ((a.era || "").trim()) o.era = a.era.trim();
         if (a.cover) o.cover = a.cover;
+        if (a.documents) o.documents = a.documents;
         o.photos = (a.photos || []).map((p) => {
           const q = { file: p.file };
           for (const k of FIELDS) if ((p[k] || "").trim()) q[k] = p[k].trim();

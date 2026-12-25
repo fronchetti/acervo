@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -21,18 +21,19 @@
     </nav>
   </header>
 
-  <main class="container">
-    <section class="intro">
+  <main class="container tree-page">
+    <section class="intro tree-intro">
       <h1>Árvore genealógica</h1>
-      <p>De onde viemos e quem somos.</p>
-      <p class="swipe-hint">Deslize para o lado para ver a árvore inteira →</p>
+      <p id="tree-basis">De onde viemos e quem somos.</p>
+      <p class="tree-help">Toque em uma pessoa para ver de quem ela descende e quem veio dela.</p>
     </section>
-    <div class="tree-scroll">
-      <div id="tree" class="tree" aria-live="polite"><p class="loading">Carregando árvore…</p></div>
+    <div class="tree-area">
+      <div id="tree" class="tree"><p class="loading">Carregando árvore…</p></div>
     </div>
+    <aside id="tree-panel" class="tree-panel" aria-live="polite" hidden></aside>
   </main>
 
   <footer class="site-footer">Família Fronchetti</footer>
-  <script src="js/arvore.js?v=3"></script>
+  <script src="js/arvore.js?v=5"></script>
 </body>
 </html>
