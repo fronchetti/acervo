@@ -1186,7 +1186,7 @@
         {
           "id": "1950-a-grande-familia-de-pedro",
           "title": "A grande família de Pedro",
-          "description": "Página de revista sobre Pedro e Jandyra, pais de Maria da Glória, com os 14 filhos reunidos em Uniflor.",
+          "description": "Página de revista sobre Pedro e Jandyra, com os 14 filhos reunidos em Uniflor. Antes do Paraná, a família saiu de Minas em 1935 e viveu em Penápolis. Foi provavelmente lá que a filha Maria da Glória conheceu Manoel, recém-chegado de Portugal. Os dois se casaram na cidade em 1947.",
           "people": "Pedro Arnaut de Toledo, Jandyra e os filhos Geraldo, Elpídio, Aurora, Ademar, Sebastião, José, Guiomar, Maria da Glória, Pedro, Nair, Ivo, Terezinha, Alzira e Geralda",
           "date": "Anos 1950 (data aproximada)",
           "place": "Uniflor, Paraná",
@@ -1195,6 +1195,28 @@
             "pagina-1.jpg"
           ],
           "pdf": "1950-a-grande-familia-de-pedro.pdf"
+        },
+        {
+          "id": "1964-lembranca-maria-julia",
+          "title": "Lembrança de falecimento de Maria Júlia",
+          "description": "Irmã de Manoel, veio de Portugal em 1941. Nasceu em 5 de março de 1916, a mesma data da sua ficha de imigração, e faleceu aos 48 anos.",
+          "people": "Maria Júlia Braz Almeida",
+          "date": "12 de abril de 1964",
+          "pages": [
+            "pagina-1.jpg"
+          ],
+          "pdf": "1964-lembranca-maria-julia.pdf"
+        },
+        {
+          "id": "1966-lembranca-joana",
+          "title": "Lembrança da missa de 7º dia de Joana",
+          "description": "Mãe de Manoel. Nasceu em Ourém em 25 de fevereiro de 1884 e faleceu aos 81 anos, 23 anos depois de chegar ao Brasil com o filho.",
+          "people": "Joana de Jesus",
+          "date": "8 de fevereiro de 1966",
+          "pages": [
+            "pagina-1.jpg"
+          ],
+          "pdf": "1966-lembranca-joana.pdf"
         },
         {
           "id": "1989-certidao-de-obito-manoel",
