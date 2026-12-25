@@ -94,12 +94,203 @@
           "born": "1926",
           "bornDate": "12 de dezembro de 1926",
           "note": "Aiuruoca, Minas Gerais",
+          "siblings": "Geraldo, Elpídio, Aurora, Ademar, Sebastião, José, Guiomar, Pedro, Nair, Ivo, Terezinha, Alzira e Geralda",
           "parents": {
             "father": {
-              "name": "Pedro Arnaut Toledo"
+              "name": "Pedro Arnaut de Toledo",
+              "born": "1889",
+              "bornDate": "29 de junho de 1889",
+              "died": "1975",
+              "diedPlace": "Nova Esperança, Paraná",
+              "note": "Aiuruoca, Minas Gerais",
+              "about": "Mineiro, foi para Penápolis e depois para o Paraná, onde abriu a Fazenda Santa Cruz e se tornou um dos pioneiros de Uniflor. A praça onde a cidade começou leva o nome dele. Teve 14 filhos.",
+              "siblings": "José, Antônio Miguel, Izabel, Ana Cândida, Alexandrina, Mariana, Cecília Maria, Maria da Glória e Agnelo",
+              "parents": {
+                "father": {
+                  "name": "Francisco Antonio Arnaut",
+                  "born": "1870",
+                  "bornDate": "dezembro de 1870",
+                  "parents": {
+                    "father": {
+                      "name": "Antonio Arnaut de Toledo",
+                      "born": "1841",
+                      "parents": {
+                        "father": {
+                          "name": "Francisco Arnaut de Toledo",
+                          "born": "1804",
+                          "bornDate": "agosto de 1804",
+                          "died": "1869",
+                          "diedDate": "4 de março de 1869",
+                          "diedPlace": "Aiuruoca, Minas Gerais",
+                          "note": "Alagoa, Minas Gerais",
+                          "parents": {
+                            "father": {
+                              "name": "José Correa Arnaut de Toledo",
+                              "born": "1744",
+                              "bornDate": "batizado em 6 de outubro de 1744",
+                              "died": "1819",
+                              "diedDate": "30 de agosto de 1819",
+                              "diedPlace": "Aiuruoca, Minas Gerais",
+                              "note": "Aiuruoca, Minas Gerais",
+                              "about": "Era capitão.",
+                              "parents": {
+                                "father": {
+                                  "name": "Manoel Correa Arnaut",
+                                  "born": "1704",
+                                  "bornDate": "batizado em 23 de janeiro de 1704",
+                                  "note": "Lisboa, Portugal",
+                                  "about": "Veio de Lisboa para Minas Gerais e deu origem aos Arnaut de Toledo de Aiuruoca."
+                                },
+                                "mother": {
+                                  "name": "Teresa Joaquina de Toledo",
+                                  "born": "1723",
+                                  "note": "Carrancas, Minas Gerais"
+                                }
+                              }
+                            },
+                            "mother": {
+                              "name": "Ana Mendes de Carvalho",
+                              "born": "1777",
+                              "died": "1836",
+                              "parents": {
+                                "father": {
+                                  "name": "Joaquim Mendes de Carvalho"
+                                },
+                                "mother": {
+                                  "name": "Maria Josefa de Carvalho"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "mother": {
+                          "name": "Anna Victoria de São José",
+                          "born": "1815",
+                          "bornDate": "janeiro de 1815",
+                          "died": "1859",
+                          "diedDate": "8 de dezembro de 1859",
+                          "diedPlace": "Alagoa, Minas Gerais",
+                          "note": "Aiuruoca, Minas Gerais",
+                          "parents": {
+                            "father": {
+                              "name": "Manoel Furquim da Luz",
+                              "born": "1762",
+                              "died": "1822"
+                            },
+                            "mother": {
+                              "name": "Maria Mendes de Carvalho",
+                              "born": "1796",
+                              "died": "1844"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "mother": {
+                      "name": "Maria Claudina da Conceição",
+                      "born": "c. 1850",
+                      "died": "1887",
+                      "diedDate": "outubro de 1887",
+                      "diedPlace": "Alagoa, Minas Gerais",
+                      "parents": {
+                        "father": {
+                          "name": "Francisco Pedro Ribeiro",
+                          "born": "1823",
+                          "note": "Minas Gerais",
+                          "parents": {
+                            "father": {
+                              "name": "Pedro Antônio Ribeiro",
+                              "born": "1782"
+                            },
+                            "mother": {
+                              "name": "Victoriana Maria de Jesus",
+                              "born": "1794"
+                            }
+                          }
+                        },
+                        "mother": {
+                          "name": "Anna Zeferina de São José",
+                          "born": "c. 1830",
+                          "note": "Minas Gerais",
+                          "parents": {
+                            "father": {
+                              "name": "José de Campos e Silva"
+                            },
+                            "mother": {
+                              "name": "Anna Zeferina de São José"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "mother": {
+                  "name": "Maria Zeferina do Sacramento",
+                  "born": "c. 1876",
+                  "died": "1916",
+                  "diedDate": "22 de junho de 1916",
+                  "diedPlace": "Aiuruoca, Minas Gerais",
+                  "note": "Aiuruoca, Minas Gerais",
+                  "parents": {
+                    "father": {
+                      "name": "Pedro Francisco de Oliveira",
+                      "note": "Ilha Grande, Rio de Janeiro",
+                      "parents": {
+                        "father": {
+                          "name": "Francisco Antonio de Oliveira"
+                        },
+                        "mother": {
+                          "name": "Fortunata Maria da Conceição"
+                        }
+                      }
+                    },
+                    "mother": {
+                      "name": "Maria Gertrudes do Sacramento",
+                      "born": "1842",
+                      "bornDate": "batizada em 8 de maio de 1842",
+                      "note": "Aiuruoca, Minas Gerais",
+                      "parents": {
+                        "father": {
+                          "name": "Manoel Ferreira de Carvalho",
+                          "born": "1805",
+                          "died": "1873"
+                        },
+                        "mother": {
+                          "name": "Anna Zeferina de Barros",
+                          "born": "1821",
+                          "died": "1873"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
             },
             "mother": {
-              "name": "Jandyra Flôres"
+              "name": "Jandyra Flôres",
+              "born": "1887",
+              "died": "1975",
+              "diedPlace": "Nova Esperança, Paraná",
+              "note": "Aiuruoca, Minas Gerais",
+              "about": "Em Uniflor, tinha a “venda da dona Jandira Arnaut”, conhecida pelos doces caseiros.",
+              "siblings": "Manoela Cândida, Francisco, Iria Angélica e Alfredo",
+              "parents": {
+                "father": {
+                  "name": "Cantídio Ferreira Flores",
+                  "parents": {
+                    "father": {
+                      "name": "José Flauzino de Carvalho"
+                    },
+                    "mother": {
+                      "name": "Marcolina Severina de Jesus"
+                    }
+                  }
+                },
+                "mother": {
+                  "name": "Maria Francisca das Chagas"
+                }
+              }
             }
           }
         }

@@ -219,8 +219,9 @@ a { color: inherit; }
 .gen-row { display: grid; gap: .9rem; }
 .pair { display: flex; align-items: stretch; }
 .pair .amp { flex: 0 0 22px; align-self: center; text-align: center; font-family: var(--serif-display); font-style: italic; color: var(--olive); }
+.card-box { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
 .card {
-  flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem;
+  flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem;
   font: inherit; color: inherit; text-align: center; cursor: pointer; padding: .6rem .5rem; min-height: 62px;
   background: var(--paper); border: 1px solid #cfd2cb; border-radius: 6px; transition: opacity .2s, border-color .2s, background .2s;
 }
@@ -241,9 +242,21 @@ a { color: inherit; }
 .tree.wide .gen-label { margin: 0; padding-right: .75rem; }
 .tree.wide .gen-row { display: flex; gap: 0; }
 .tree.wide .pair { flex: none; }
-.tree.wide .card { flex: 0 0 110px; }
+.tree.wide .card-box { flex: 0 0 110px; }
+.tree.wide .gen:first-of-type { padding-top: 16px; }
 .tree.wide .card-parents { display: none; }
 .tree.wide .card-name { font-size: .98rem; }
+
+.more { font: inherit; font-size: .85rem; cursor: pointer; color: var(--terracotta-dark); background: none; border: 1px dashed var(--sepia); border-bottom: 0; border-radius: 6px 6px 0 0; min-height: 34px; }
+.more:hover, .more:focus-visible { background: var(--paper); outline: 2px solid var(--terracotta); outline-offset: -2px; }
+.more-sign { font-weight: 600; margin-right: .35rem; }
+.tree.wide .more { position: absolute; z-index: 2; top: -20px; left: 50%; transform: translateX(-50%); width: 40px; min-height: 40px; padding: 0; border: 0; background: none; outline: 0; }
+.tree.wide .more-sign { display: grid; place-items: center; width: 24px; height: 24px; margin: 0 auto; border-radius: 50%; font-size: 1.1rem; line-height: 1; background: var(--terracotta); color: #fff; }
+.tree.wide .more:hover .more-sign, .tree.wide .more:focus-visible .more-sign { background: var(--terracotta-dark); box-shadow: 0 0 0 3px rgba(61, 90, 108, .3); }
+.tree.wide .more-text { display: none; }
+.tree.wide .more + .card { padding-top: .95rem; }
+.tree-oldest { margin-top: .9rem; }
+.tree-oldest[hidden] { display: none; }
 
 .tree-panel {
   position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 20;
